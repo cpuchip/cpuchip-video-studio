@@ -19,3 +19,15 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+This repository holds more than code, so its files carry three kinds of terms:
+
+- Code (the engine, the tools, the tests and the scene scripts) is under the MIT License above.
+- Data we made, where no other terms are stated (shot lists, timelines, beat files, scripts' timing and the demo's
+  files), is dedicated to the public domain under CC0 1.0 Universal:
+  https://creativecommons.org/publicdomain/zero/1.0/
+- Files from other sources (pictures, the star catalog and anything else credited in NOTICE.md or
+  engine/assets/algol/credits.json) keep the terms of their original source, as listed there. Two pictures are
+  CC BY-SA 3.0.

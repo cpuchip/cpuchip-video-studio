@@ -76,5 +76,5 @@ videos/            _template/, demo/, sky01-algol/
 
 ## License
 
-Code: MIT ([LICENSE](LICENSE)). Third-party work keeps its own terms: see [NOTICE.md](NOTICE.md). Film 1's pictures
+Code: MIT. Data we made: CC0. Files from other sources keep their own terms ([LICENSE](LICENSE), [NOTICE.md](NOTICE.md)). Film 1's pictures
 are credited one by one in `engine/assets/algol/credits.json`, and two of them are CC BY-SA 3.0.

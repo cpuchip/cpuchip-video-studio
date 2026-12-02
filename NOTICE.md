@@ -1,6 +1,6 @@
 # Third-party notices
 
-The code in this repository is MIT-licensed (see [LICENSE](LICENSE)). The work below keeps its own terms.
+The code in this repository is MIT-licensed, data we made is CC0, and files from other sources keep their own terms (see [LICENSE](LICENSE)). The work below keeps its own terms.
 
 ## Ideas
 
