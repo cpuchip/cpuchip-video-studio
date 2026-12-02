@@ -2,4 +2,4 @@
 shots:
   - {from: 0, scene: demo_orbit, title: "cpuchip-video-studio", period: 8, cam: 20}
   - {from: "line:pure function@-0.5", scene: demo_orbit, period: 6, cam: 140, color: "#ce54d6", xfade: 0.8}
-  - {from: "line:Rendered on the CPU@-0.5", scene: demo_orbit, period: 10, cam: 260, color: "#f2b45a", xfade: 0.8}
+  - {from: "line:Rendered on the CPU@-0.5", scene: demo_orbit, period: 10, cam: 100, color: "#f2b45a", xfade: 0.8}
