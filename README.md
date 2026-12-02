@@ -44,9 +44,11 @@ python3 tools/demo.py                            # the demo's audio, made in cod
 python3 tools/scene3d.py stills demo --times 3 10 16 --workers 3
 # -> videos/demo/build/stills/*.png and videos/demo/build/contact.png: open them and look
 python3 tools/scene3d.py video demo --out videos/demo/build/demo.mp4 --workers 4
-# -> a 24-second 1280x720 mp4 with sound (about 1 s a frame a worker, so a few minutes)
+# -> a 24-second 1280x720 mp4 with sound (69 s on 4 workers on a 16-core desktop CPU)
 tools/test.sh                                    # every test
 ```
+
+Containers are named `cvs-<step>-<pid>`. Set `CVS_OWNER` to put your own name on them on a shared machine.
 
 Film 1, the picture alone:
 
