@@ -6,7 +6,7 @@ it points at Google's own page and says what to look for there.
 
 ## The shape we use, and why
 
-- **Two scripts, never one.** A consent script opens a browser once, you sign in and agree, and it saves a token
+- **Two scripts.** A consent script opens a browser once, you sign in and agree, and it saves a token
   file. The upload script only reads that token. If the two were one script, any upload could stop and wait for a
   browser, and an upload run by an agent at night would hang there.
 - **The uploader cannot make a video public.** Its list of allowed privacy settings holds only `private` and

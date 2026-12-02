@@ -17,7 +17,7 @@ seen to fail before it was trusted. The breaks, and what failed (2026-12-02):
 | test_leakscan | a home-folder path planted in a tool's first line | the repo-is-clean test reported it |
 | rochetest.mjs | the L1 point moved by 0.01 | 9 FAILED |
 
-Each break was made in a scratch copy, never in this tree, and every test passes on the tree as committed.
+Each break was made in a scratch copy of the repo, and every test passes on the tree as committed.
 
 The film's port has its own check, done once by hand: frames of film 1 rendered from this repo and from the
 project it came from are identical byte for byte (at 60, 110, 215, 225 and 265 s), with the same data
