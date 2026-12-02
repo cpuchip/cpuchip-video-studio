@@ -2,3 +2,4 @@ engine/node_modules/
 videos/*/build/
 __pycache__/
 *.pyc
+.credentials/

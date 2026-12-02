@@ -1,0 +1,7 @@
+# The YouTube tools' libraries, pinned. Install them where you run the uploader (it needs the network; the tests do not
+# need these at all). pip install -r tools/youtube/requirements.txt
+google-api-python-client==2.202.0
+google-auth==2.62.2
+google-auth-oauthlib==1.5.0
+google-auth-httplib2==0.4.4
+pyyaml==6.0.3
