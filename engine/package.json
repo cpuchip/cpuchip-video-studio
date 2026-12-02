@@ -1,0 +1,10 @@
+{
+  "name": "scene3d",
+  "private": true,
+  "description": "The 3D music-video renderer: three.js scenes drawn frame by frame in headless Chromium (SwiftShader)",
+  "type": "module",
+  "dependencies": {
+    "three": "0.170.0",
+    "playwright-core": "1.56.0"
+  }
+}

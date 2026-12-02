@@ -1,0 +1,3832 @@
+[
+ {
+  "type": "section",
+  "title": "COLD OPEN",
+  "start": 1.2
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "There is a star that winks at you.",
+  "start": 1.2,
+  "end": 3.18,
+  "words": [
+   {
+    "w": "There",
+    "start": 1.2,
+    "end": 1.62
+   },
+   {
+    "w": "is",
+    "start": 1.62,
+    "end": 1.76
+   },
+   {
+    "w": "a",
+    "start": 1.76,
+    "end": 2.02
+   },
+   {
+    "w": "star",
+    "start": 2.02,
+    "end": 2.1
+   },
+   {
+    "w": "that",
+    "start": 2.1,
+    "end": 2.3
+   },
+   {
+    "w": "winks",
+    "start": 2.3,
+    "end": 2.54
+   },
+   {
+    "w": "at",
+    "start": 2.54,
+    "end": 2.72
+   },
+   {
+    "w": "you.",
+    "start": 2.72,
+    "end": 3.18
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "Almost every three days, it goes dim for a few hours. Then it comes right back.",
+  "start": 3.44,
+  "end": 8.54,
+  "words": [
+   {
+    "w": "Almost",
+    "start": 3.44,
+    "end": 3.76
+   },
+   {
+    "w": "every",
+    "start": 3.76,
+    "end": 4.34
+   },
+   {
+    "w": "three",
+    "start": 4.34,
+    "end": 4.72
+   },
+   {
+    "w": "days,",
+    "start": 4.72,
+    "end": 5.0
+   },
+   {
+    "w": "it",
+    "start": 5.48,
+    "end": 5.72
+   },
+   {
+    "w": "goes",
+    "start": 5.72,
+    "end": 5.9
+   },
+   {
+    "w": "dim",
+    "start": 5.9,
+    "end": 6.16
+   },
+   {
+    "w": "for",
+    "start": 6.16,
+    "end": 6.4
+   },
+   {
+    "w": "a",
+    "start": 6.4,
+    "end": 6.48
+   },
+   {
+    "w": "few",
+    "start": 6.48,
+    "end": 6.64
+   },
+   {
+    "w": "hours.",
+    "start": 6.64,
+    "end": 7.02
+   },
+   {
+    "w": "Then",
+    "start": 7.34,
+    "end": 7.58
+   },
+   {
+    "w": "it",
+    "start": 7.58,
+    "end": 7.76
+   },
+   {
+    "w": "comes",
+    "start": 7.76,
+    "end": 7.96
+   },
+   {
+    "w": "right",
+    "start": 7.96,
+    "end": 8.2
+   },
+   {
+    "w": "back.",
+    "start": 8.2,
+    "end": 8.54
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "Its name is Algol. It sits in the head of Medusa, and people called it the Demon Star.",
+  "start": 9.34,
+  "end": 15.64,
+  "words": [
+   {
+    "w": "Its",
+    "start": 9.34,
+    "end": 9.52
+   },
+   {
+    "w": "name",
+    "start": 9.52,
+    "end": 9.7
+   },
+   {
+    "w": "is",
+    "start": 9.7,
+    "end": 9.96
+   },
+   {
+    "w": "Algol.",
+    "start": 9.96,
+    "end": 10.32
+   },
+   {
+    "w": "It",
+    "start": 10.96,
+    "end": 11.14
+   },
+   {
+    "w": "sits",
+    "start": 11.14,
+    "end": 11.36
+   },
+   {
+    "w": "in",
+    "start": 11.36,
+    "end": 11.74
+   },
+   {
+    "w": "the",
+    "start": 11.74,
+    "end": 11.88
+   },
+   {
+    "w": "head",
+    "start": 11.88,
+    "end": 12.12
+   },
+   {
+    "w": "of",
+    "start": 12.12,
+    "end": 12.7
+   },
+   {
+    "w": "Medusa,",
+    "start": 12.7,
+    "end": 13.1
+   },
+   {
+    "w": "and",
+    "start": 13.7,
+    "end": 13.82
+   },
+   {
+    "w": "people",
+    "start": 13.82,
+    "end": 14.14
+   },
+   {
+    "w": "called",
+    "start": 14.14,
+    "end": 14.58
+   },
+   {
+    "w": "it",
+    "start": 14.58,
+    "end": 14.8
+   },
+   {
+    "w": "the",
+    "start": 14.8,
+    "end": 14.96
+   },
+   {
+    "w": "Demon",
+    "start": 14.96,
+    "end": 15.28
+   },
+   {
+    "w": "Star.",
+    "start": 15.28,
+    "end": 15.64
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "So why does it wink?",
+  "start": 16.28,
+  "end": 17.12,
+  "words": [
+   {
+    "w": "So",
+    "start": 16.28,
+    "end": 16.48
+   },
+   {
+    "w": "why",
+    "start": 16.48,
+    "end": 16.64
+   },
+   {
+    "w": "does",
+    "start": 16.64,
+    "end": 16.82
+   },
+   {
+    "w": "it",
+    "start": 16.82,
+    "end": 16.94
+   },
+   {
+    "w": "wink?",
+    "start": 16.94,
+    "end": 17.12
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "It took people almost three hundred and fifty years to see the whole of it. And the answer has a twist.",
+  "start": 17.78,
+  "end": 23.88,
+  "words": [
+   {
+    "w": "It",
+    "start": 17.78,
+    "end": 18.06
+   },
+   {
+    "w": "took",
+    "start": 18.06,
+    "end": 18.22
+   },
+   {
+    "w": "people",
+    "start": 18.22,
+    "end": 18.6
+   },
+   {
+    "w": "almost",
+    "start": 18.6,
+    "end": 18.96
+   },
+   {
+    "w": "three",
+    "start": 18.96,
+    "end": 19.21
+   },
+   {
+    "w": "hundred",
+    "start": 19.21,
+    "end": 19.46
+   },
+   {
+    "w": "and",
+    "start": 19.46,
+    "end": 19.71
+   },
+   {
+    "w": "fifty",
+    "start": 19.71,
+    "end": 19.96
+   },
+   {
+    "w": "years",
+    "start": 19.96,
+    "end": 20.56
+   },
+   {
+    "w": "to",
+    "start": 20.56,
+    "end": 20.84
+   },
+   {
+    "w": "see",
+    "start": 20.84,
+    "end": 21.04
+   },
+   {
+    "w": "the",
+    "start": 21.04,
+    "end": 21.2
+   },
+   {
+    "w": "whole",
+    "start": 21.2,
+    "end": 21.34
+   },
+   {
+    "w": "of",
+    "start": 21.34,
+    "end": 21.48
+   },
+   {
+    "w": "it.",
+    "start": 21.48,
+    "end": 21.74
+   },
+   {
+    "w": "And",
+    "start": 22.02,
+    "end": 22.52
+   },
+   {
+    "w": "the",
+    "start": 22.52,
+    "end": 22.72
+   },
+   {
+    "w": "answer",
+    "start": 22.72,
+    "end": 23.12
+   },
+   {
+    "w": "has",
+    "start": 23.12,
+    "end": 23.58
+   },
+   {
+    "w": "a",
+    "start": 23.58,
+    "end": 23.72
+   },
+   {
+    "w": "twist.",
+    "start": 23.72,
+    "end": 23.88
+   }
+  ]
+ },
+ {
+  "type": "section",
+  "title": "FIND IT",
+  "start": 25.614
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "First, find it.",
+  "start": 25.614,
+  "end": 27.014,
+  "words": [
+   {
+    "w": "First,",
+    "start": 25.614,
+    "end": 26.274
+   },
+   {
+    "w": "find",
+    "start": 26.274,
+    "end": 26.714
+   },
+   {
+    "w": "it.",
+    "start": 26.714,
+    "end": 27.014
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "On a November evening, look northeast, below and to the right of the W of Cassiopeia. There. That one.",
+  "start": 27.654,
+  "end": 35.614,
+  "words": [
+   {
+    "w": "On",
+    "start": 27.654,
+    "end": 27.734
+   },
+   {
+    "w": "a",
+    "start": 27.734,
+    "end": 27.854
+   },
+   {
+    "w": "November",
+    "start": 27.854,
+    "end": 28.214
+   },
+   {
+    "w": "evening,",
+    "start": 28.214,
+    "end": 28.774
+   },
+   {
+    "w": "look",
+    "start": 29.254,
+    "end": 29.434
+   },
+   {
+    "w": "northeast,",
+    "start": 29.434,
+    "end": 30.014
+   },
+   {
+    "w": "below",
+    "start": 30.014,
+    "end": 30.894
+   },
+   {
+    "w": "and",
+    "start": 30.894,
+    "end": 30.894
+   },
+   {
+    "w": "to",
+    "start": 30.894,
+    "end": 31.174
+   },
+   {
+    "w": "the",
+    "start": 31.174,
+    "end": 31.294
+   },
+   {
+    "w": "right",
+    "start": 31.294,
+    "end": 31.554
+   },
+   {
+    "w": "of",
+    "start": 31.554,
+    "end": 32.214
+   },
+   {
+    "w": "the",
+    "start": 32.214,
+    "end": 32.554
+   },
+   {
+    "w": "W",
+    "start": 32.554,
+    "end": 32.814
+   },
+   {
+    "w": "of",
+    "start": 32.814,
+    "end": 33.094
+   },
+   {
+    "w": "Cassiopeia.",
+    "start": 33.094,
+    "end": 33.614
+   },
+   {
+    "w": "There.",
+    "start": 34.254,
+    "end": 34.634
+   },
+   {
+    "w": "That",
+    "start": 35.294,
+    "end": 35.414
+   },
+   {
+    "w": "one.",
+    "start": 35.414,
+    "end": 35.614
+   }
+  ]
+ },
+ {
+  "type": "section",
+  "title": "1669",
+  "start": 37.015
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "Sixteen sixty-nine. An astronomer named Montanari notices something odd.",
+  "start": 38.435,
+  "end": 43.695,
+  "words": [
+   {
+    "w": "Sixteen",
+    "start": 38.435,
+    "end": 38.735
+   },
+   {
+    "w": "sixty-nine.",
+    "start": 38.735,
+    "end": 39.035
+   },
+   {
+    "w": "An",
+    "start": 39.655,
+    "end": 39.715
+   },
+   {
+    "w": "astronomer",
+    "start": 39.715,
+    "end": 40.115
+   },
+   {
+    "w": "named",
+    "start": 40.115,
+    "end": 40.615
+   },
+   {
+    "w": "Montanari",
+    "start": 40.615,
+    "end": 41.855
+   },
+   {
+    "w": "notices",
+    "start": 41.855,
+    "end": 42.675
+   },
+   {
+    "w": "something",
+    "start": 42.675,
+    "end": 43.195
+   },
+   {
+    "w": "odd.",
+    "start": 43.195,
+    "end": 43.695
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "Some years, Algol looks bright. Some years, it does not.",
+  "start": 44.275,
+  "end": 47.815,
+  "words": [
+   {
+    "w": "Some",
+    "start": 44.275,
+    "end": 44.435
+   },
+   {
+    "w": "years,",
+    "start": 44.435,
+    "end": 44.735
+   },
+   {
+    "w": "Algol",
+    "start": 44.735,
+    "end": 45.195
+   },
+   {
+    "w": "looks",
+    "start": 45.195,
+    "end": 45.475
+   },
+   {
+    "w": "bright.",
+    "start": 45.475,
+    "end": 45.775
+   },
+   {
+    "w": "Some",
+    "start": 46.315,
+    "end": 46.615
+   },
+   {
+    "w": "years,",
+    "start": 46.615,
+    "end": 46.875
+   },
+   {
+    "w": "it",
+    "start": 46.875,
+    "end": 47.395
+   },
+   {
+    "w": "does",
+    "start": 47.395,
+    "end": 47.535
+   },
+   {
+    "w": "not.",
+    "start": 47.535,
+    "end": 47.815
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "And nobody can find a pattern.",
+  "start": 48.635,
+  "end": 49.895,
+  "words": [
+   {
+    "w": "And",
+    "start": 48.635,
+    "end": 48.735
+   },
+   {
+    "w": "nobody",
+    "start": 48.735,
+    "end": 48.995
+   },
+   {
+    "w": "can",
+    "start": 48.995,
+    "end": 49.275
+   },
+   {
+    "w": "find",
+    "start": 49.275,
+    "end": 49.475
+   },
+   {
+    "w": "a",
+    "start": 49.475,
+    "end": 49.635
+   },
+   {
+    "w": "pattern.",
+    "start": 49.635,
+    "end": 49.895
+   }
+  ]
+ },
+ {
+  "type": "section",
+  "title": "1782",
+  "start": 51.92
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "A hundred and thirteen years go by.",
+  "start": 51.92,
+  "end": 53.86,
+  "words": [
+   {
+    "w": "A",
+    "start": 51.92,
+    "end": 52.18
+   },
+   {
+    "w": "hundred",
+    "start": 52.18,
+    "end": 52.44
+   },
+   {
+    "w": "and",
+    "start": 52.44,
+    "end": 52.7
+   },
+   {
+    "w": "thirteen",
+    "start": 52.7,
+    "end": 52.96
+   },
+   {
+    "w": "years",
+    "start": 52.96,
+    "end": 53.4
+   },
+   {
+    "w": "go",
+    "start": 53.4,
+    "end": 53.64
+   },
+   {
+    "w": "by.",
+    "start": 53.64,
+    "end": 53.86
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "Then, in York, in England, a teenager named John Goodricke watches it every clear night, all winter, comparing it by eye with the stars around it.",
+  "start": 54.48,
+  "end": 65.3,
+  "words": [
+   {
+    "w": "Then,",
+    "start": 54.48,
+    "end": 54.86
+   },
+   {
+    "w": "in",
+    "start": 54.86,
+    "end": 55.36
+   },
+   {
+    "w": "York,",
+    "start": 55.36,
+    "end": 55.68
+   },
+   {
+    "w": "in",
+    "start": 56.02,
+    "end": 56.12
+   },
+   {
+    "w": "England,",
+    "start": 56.12,
+    "end": 56.42
+   },
+   {
+    "w": "a",
+    "start": 56.78,
+    "end": 56.86
+   },
+   {
+    "w": "teenager",
+    "start": 56.86,
+    "end": 57.26
+   },
+   {
+    "w": "named",
+    "start": 57.26,
+    "end": 58.06
+   },
+   {
+    "w": "John",
+    "start": 58.06,
+    "end": 58.42
+   },
+   {
+    "w": "Goodricke",
+    "start": 58.42,
+    "end": 58.84
+   },
+   {
+    "w": "watches",
+    "start": 58.84,
+    "end": 59.52
+   },
+   {
+    "w": "it",
+    "start": 59.52,
+    "end": 59.76
+   },
+   {
+    "w": "every",
+    "start": 59.76,
+    "end": 60.22
+   },
+   {
+    "w": "clear",
+    "start": 60.22,
+    "end": 60.48
+   },
+   {
+    "w": "night,",
+    "start": 60.48,
+    "end": 60.8
+   },
+   {
+    "w": "all",
+    "start": 61.18,
+    "end": 61.22
+   },
+   {
+    "w": "winter,",
+    "start": 61.22,
+    "end": 61.62
+   },
+   {
+    "w": "comparing",
+    "start": 62.3,
+    "end": 62.7
+   },
+   {
+    "w": "it",
+    "start": 62.7,
+    "end": 62.96
+   },
+   {
+    "w": "by",
+    "start": 62.96,
+    "end": 63.14
+   },
+   {
+    "w": "eye",
+    "start": 63.14,
+    "end": 63.44
+   },
+   {
+    "w": "with",
+    "start": 63.44,
+    "end": 64.16
+   },
+   {
+    "w": "the",
+    "start": 64.16,
+    "end": 64.36
+   },
+   {
+    "w": "stars",
+    "start": 64.36,
+    "end": 64.62
+   },
+   {
+    "w": "around",
+    "start": 64.62,
+    "end": 64.92
+   },
+   {
+    "w": "it.",
+    "start": 64.92,
+    "end": 65.3
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "And one night, he catches it.",
+  "start": 65.6,
+  "end": 67.78,
+  "words": [
+   {
+    "w": "And",
+    "start": 65.6,
+    "end": 65.98
+   },
+   {
+    "w": "one",
+    "start": 65.98,
+    "end": 66.28
+   },
+   {
+    "w": "night,",
+    "start": 66.28,
+    "end": 66.54
+   },
+   {
+    "w": "he",
+    "start": 66.54,
+    "end": 66.88
+   },
+   {
+    "w": "catches",
+    "start": 66.88,
+    "end": 67.16
+   },
+   {
+    "w": "it.",
+    "start": 67.16,
+    "end": 67.78
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "Algol fades for nearly three and a half hours. Then it climbs back, just as long.",
+  "start": 68.14,
+  "end": 73.9,
+  "words": [
+   {
+    "w": "Algol",
+    "start": 68.14,
+    "end": 68.3
+   },
+   {
+    "w": "fades",
+    "start": 68.3,
+    "end": 68.62
+   },
+   {
+    "w": "for",
+    "start": 68.62,
+    "end": 69.6
+   },
+   {
+    "w": "nearly",
+    "start": 69.6,
+    "end": 70.08
+   },
+   {
+    "w": "three",
+    "start": 70.08,
+    "end": 70.38
+   },
+   {
+    "w": "and",
+    "start": 70.38,
+    "end": 70.52
+   },
+   {
+    "w": "a",
+    "start": 70.52,
+    "end": 70.62
+   },
+   {
+    "w": "half",
+    "start": 70.62,
+    "end": 70.82
+   },
+   {
+    "w": "hours.",
+    "start": 70.82,
+    "end": 71.22
+   },
+   {
+    "w": "Then",
+    "start": 71.58,
+    "end": 71.84
+   },
+   {
+    "w": "it",
+    "start": 71.84,
+    "end": 71.96
+   },
+   {
+    "w": "climbs",
+    "start": 71.96,
+    "end": 72.16
+   },
+   {
+    "w": "back,",
+    "start": 72.16,
+    "end": 72.48
+   },
+   {
+    "w": "just",
+    "start": 73.16,
+    "end": 73.42
+   },
+   {
+    "w": "as",
+    "start": 73.42,
+    "end": 73.64
+   },
+   {
+    "w": "long.",
+    "start": 73.64,
+    "end": 73.9
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "And it does it again every two days and twenty-one hours. You could set a clock by it.",
+  "start": 74.34,
+  "end": 79.16,
+  "words": [
+   {
+    "w": "And",
+    "start": 74.34,
+    "end": 74.56
+   },
+   {
+    "w": "it",
+    "start": 74.56,
+    "end": 74.68
+   },
+   {
+    "w": "does",
+    "start": 74.68,
+    "end": 74.84
+   },
+   {
+    "w": "it",
+    "start": 74.84,
+    "end": 74.96
+   },
+   {
+    "w": "again",
+    "start": 74.96,
+    "end": 75.28
+   },
+   {
+    "w": "every",
+    "start": 75.28,
+    "end": 75.78
+   },
+   {
+    "w": "two",
+    "start": 75.78,
+    "end": 76.1
+   },
+   {
+    "w": "days",
+    "start": 76.1,
+    "end": 76.4
+   },
+   {
+    "w": "and",
+    "start": 76.4,
+    "end": 76.68
+   },
+   {
+    "w": "twenty-one",
+    "start": 76.68,
+    "end": 77.1
+   },
+   {
+    "w": "hours.",
+    "start": 77.1,
+    "end": 77.48
+   },
+   {
+    "w": "You",
+    "start": 77.48,
+    "end": 78.06
+   },
+   {
+    "w": "could",
+    "start": 78.06,
+    "end": 78.2
+   },
+   {
+    "w": "set",
+    "start": 78.2,
+    "end": 78.42
+   },
+   {
+    "w": "a",
+    "start": 78.42,
+    "end": 78.52
+   },
+   {
+    "w": "clock",
+    "start": 78.52,
+    "end": 78.72
+   },
+   {
+    "w": "by",
+    "start": 78.72,
+    "end": 78.98
+   },
+   {
+    "w": "it.",
+    "start": 78.98,
+    "end": 79.16
+   }
+  ]
+ },
+ {
+  "type": "section",
+  "title": "TWO GUESSES",
+  "start": 79.632
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "Goodricke has two guesses.",
+  "start": 79.632,
+  "end": 81.092,
+  "words": [
+   {
+    "w": "Goodricke",
+    "start": 79.632,
+    "end": 80.412
+   },
+   {
+    "w": "has",
+    "start": 80.412,
+    "end": 80.532
+   },
+   {
+    "w": "two",
+    "start": 80.532,
+    "end": 80.812
+   },
+   {
+    "w": "guesses.",
+    "start": 80.812,
+    "end": 81.092
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "Guess one. Something big is circling the star, and it keeps getting in the way. Like a moth around a porch light.",
+  "start": 81.932,
+  "end": 88.912,
+  "words": [
+   {
+    "w": "Guess",
+    "start": 81.932,
+    "end": 81.932
+   },
+   {
+    "w": "one.",
+    "start": 81.932,
+    "end": 82.292
+   },
+   {
+    "w": "Something",
+    "start": 83.152,
+    "end": 83.452
+   },
+   {
+    "w": "big",
+    "start": 83.452,
+    "end": 83.812
+   },
+   {
+    "w": "is",
+    "start": 83.812,
+    "end": 83.972
+   },
+   {
+    "w": "circling",
+    "start": 83.972,
+    "end": 84.332
+   },
+   {
+    "w": "the",
+    "start": 84.332,
+    "end": 84.572
+   },
+   {
+    "w": "star,",
+    "start": 84.572,
+    "end": 84.852
+   },
+   {
+    "w": "and",
+    "start": 84.852,
+    "end": 85.412
+   },
+   {
+    "w": "it",
+    "start": 85.412,
+    "end": 85.532
+   },
+   {
+    "w": "keeps",
+    "start": 85.532,
+    "end": 85.752
+   },
+   {
+    "w": "getting",
+    "start": 85.752,
+    "end": 86.032
+   },
+   {
+    "w": "in",
+    "start": 86.032,
+    "end": 86.172
+   },
+   {
+    "w": "the",
+    "start": 86.172,
+    "end": 86.272
+   },
+   {
+    "w": "way.",
+    "start": 86.272,
+    "end": 86.492
+   },
+   {
+    "w": "Like",
+    "start": 86.792,
+    "end": 87.392
+   },
+   {
+    "w": "a",
+    "start": 87.392,
+    "end": 87.572
+   },
+   {
+    "w": "moth",
+    "start": 87.572,
+    "end": 87.832
+   },
+   {
+    "w": "around",
+    "start": 87.832,
+    "end": 88.212
+   },
+   {
+    "w": "a",
+    "start": 88.212,
+    "end": 88.432
+   },
+   {
+    "w": "porch",
+    "start": 88.432,
+    "end": 88.612
+   },
+   {
+    "w": "light.",
+    "start": 88.612,
+    "end": 88.912
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "Guess two. The star has a dark patch, and it is spinning.",
+  "start": 89.752,
+  "end": 93.372,
+  "words": [
+   {
+    "w": "Guess",
+    "start": 89.752,
+    "end": 89.892
+   },
+   {
+    "w": "two.",
+    "start": 89.892,
+    "end": 90.292
+   },
+   {
+    "w": "The",
+    "start": 90.772,
+    "end": 90.932
+   },
+   {
+    "w": "star",
+    "start": 90.932,
+    "end": 91.212
+   },
+   {
+    "w": "has",
+    "start": 91.212,
+    "end": 91.432
+   },
+   {
+    "w": "a",
+    "start": 91.432,
+    "end": 91.572
+   },
+   {
+    "w": "dark",
+    "start": 91.572,
+    "end": 91.932
+   },
+   {
+    "w": "patch,",
+    "start": 91.932,
+    "end": 92.252
+   },
+   {
+    "w": "and",
+    "start": 92.252,
+    "end": 92.732
+   },
+   {
+    "w": "it",
+    "start": 92.732,
+    "end": 92.852
+   },
+   {
+    "w": "is",
+    "start": 92.852,
+    "end": 92.972
+   },
+   {
+    "w": "spinning.",
+    "start": 92.972,
+    "end": 93.372
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "Which one would you pick?",
+  "start": 94.332,
+  "end": 95.172,
+  "words": [
+   {
+    "w": "Which",
+    "start": 94.332,
+    "end": 94.432
+   },
+   {
+    "w": "one",
+    "start": 94.432,
+    "end": 94.632
+   },
+   {
+    "w": "would",
+    "start": 94.632,
+    "end": 94.812
+   },
+   {
+    "w": "you",
+    "start": 94.812,
+    "end": 94.932
+   },
+   {
+    "w": "pick?",
+    "start": 94.932,
+    "end": 95.172
+   }
+  ]
+ },
+ {
+  "type": "section",
+  "title": "1880",
+  "start": 96.991
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "Almost a hundred years later, at Harvard, Edward Pickering does the math on guess one.",
+  "start": 98.151,
+  "end": 103.291,
+  "words": [
+   {
+    "w": "Almost",
+    "start": 98.151,
+    "end": 98.711
+   },
+   {
+    "w": "a",
+    "start": 98.711,
+    "end": 98.911
+   },
+   {
+    "w": "hundred",
+    "start": 98.911,
+    "end": 99.211
+   },
+   {
+    "w": "years",
+    "start": 99.211,
+    "end": 99.471
+   },
+   {
+    "w": "later,",
+    "start": 99.471,
+    "end": 99.811
+   },
+   {
+    "w": "at",
+    "start": 100.051,
+    "end": 100.091
+   },
+   {
+    "w": "Harvard,",
+    "start": 100.091,
+    "end": 100.551
+   },
+   {
+    "w": "Edward",
+    "start": 101.351,
+    "end": 101.411
+   },
+   {
+    "w": "Pickering",
+    "start": 101.411,
+    "end": 101.831
+   },
+   {
+    "w": "does",
+    "start": 101.831,
+    "end": 102.051
+   },
+   {
+    "w": "the",
+    "start": 102.051,
+    "end": 102.271
+   },
+   {
+    "w": "math",
+    "start": 102.271,
+    "end": 102.471
+   },
+   {
+    "w": "on",
+    "start": 102.471,
+    "end": 102.751
+   },
+   {
+    "w": "guess",
+    "start": 102.751,
+    "end": 102.951
+   },
+   {
+    "w": "one.",
+    "start": 102.951,
+    "end": 103.291
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "Take a dark ball, at least three quarters as wide as the star. Swing it in front.",
+  "start": 103.971,
+  "end": 108.891,
+  "words": [
+   {
+    "w": "Take",
+    "start": 103.971,
+    "end": 104.251
+   },
+   {
+    "w": "a",
+    "start": 104.251,
+    "end": 104.391
+   },
+   {
+    "w": "dark",
+    "start": 104.391,
+    "end": 104.591
+   },
+   {
+    "w": "ball,",
+    "start": 104.591,
+    "end": 104.891
+   },
+   {
+    "w": "at",
+    "start": 105.171,
+    "end": 105.291
+   },
+   {
+    "w": "least",
+    "start": 105.291,
+    "end": 105.471
+   },
+   {
+    "w": "three",
+    "start": 105.471,
+    "end": 105.751
+   },
+   {
+    "w": "quarters",
+    "start": 105.751,
+    "end": 105.991
+   },
+   {
+    "w": "as",
+    "start": 105.991,
+    "end": 106.531
+   },
+   {
+    "w": "wide",
+    "start": 106.531,
+    "end": 106.851
+   },
+   {
+    "w": "as",
+    "start": 106.851,
+    "end": 107.051
+   },
+   {
+    "w": "the",
+    "start": 107.051,
+    "end": 107.231
+   },
+   {
+    "w": "star.",
+    "start": 107.231,
+    "end": 107.571
+   },
+   {
+    "w": "Swing",
+    "start": 107.911,
+    "end": 108.311
+   },
+   {
+    "w": "it",
+    "start": 108.311,
+    "end": 108.471
+   },
+   {
+    "w": "in",
+    "start": 108.471,
+    "end": 108.651
+   },
+   {
+    "w": "front.",
+    "start": 108.651,
+    "end": 108.891
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "The light should drop the way Algol's does. And it fits well.",
+  "start": 109.651,
+  "end": 113.471,
+  "words": [
+   {
+    "w": "The",
+    "start": 109.651,
+    "end": 109.851
+   },
+   {
+    "w": "light",
+    "start": 109.851,
+    "end": 110.051
+   },
+   {
+    "w": "should",
+    "start": 110.051,
+    "end": 110.311
+   },
+   {
+    "w": "drop",
+    "start": 110.311,
+    "end": 110.651
+   },
+   {
+    "w": "the",
+    "start": 110.651,
+    "end": 111.071
+   },
+   {
+    "w": "way",
+    "start": 111.071,
+    "end": 111.291
+   },
+   {
+    "w": "Algol's",
+    "start": 111.291,
+    "end": 111.551
+   },
+   {
+    "w": "does.",
+    "start": 111.551,
+    "end": 111.851
+   },
+   {
+    "w": "And",
+    "start": 112.151,
+    "end": 112.811
+   },
+   {
+    "w": "it",
+    "start": 112.811,
+    "end": 112.951
+   },
+   {
+    "w": "fits",
+    "start": 112.951,
+    "end": 113.131
+   },
+   {
+    "w": "well.",
+    "start": 113.131,
+    "end": 113.471
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "A spinning, spotted star would keep changing all the way around. Algol does not.",
+  "start": 114.071,
+  "end": 119.151,
+  "words": [
+   {
+    "w": "A",
+    "start": 114.071,
+    "end": 114.271
+   },
+   {
+    "w": "spinning,",
+    "start": 114.271,
+    "end": 114.751
+   },
+   {
+    "w": "spotted",
+    "start": 114.751,
+    "end": 115.131
+   },
+   {
+    "w": "star",
+    "start": 115.131,
+    "end": 115.671
+   },
+   {
+    "w": "would",
+    "start": 115.671,
+    "end": 116.151
+   },
+   {
+    "w": "keep",
+    "start": 116.151,
+    "end": 116.391
+   },
+   {
+    "w": "changing",
+    "start": 116.391,
+    "end": 116.811
+   },
+   {
+    "w": "all",
+    "start": 116.811,
+    "end": 117.211
+   },
+   {
+    "w": "the",
+    "start": 117.211,
+    "end": 117.351
+   },
+   {
+    "w": "way",
+    "start": 117.351,
+    "end": 117.531
+   },
+   {
+    "w": "around.",
+    "start": 117.531,
+    "end": 117.831
+   },
+   {
+    "w": "Algol",
+    "start": 118.471,
+    "end": 118.651
+   },
+   {
+    "w": "does",
+    "start": 118.651,
+    "end": 118.871
+   },
+   {
+    "w": "not.",
+    "start": 118.871,
+    "end": 119.151
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "But it is still only math on paper.",
+  "start": 120.571,
+  "end": 123.291,
+  "words": [
+   {
+    "w": "But",
+    "start": 120.571,
+    "end": 120.971
+   },
+   {
+    "w": "it",
+    "start": 120.971,
+    "end": 121.371
+   },
+   {
+    "w": "is",
+    "start": 121.371,
+    "end": 121.531
+   },
+   {
+    "w": "still",
+    "start": 121.531,
+    "end": 121.871
+   },
+   {
+    "w": "only",
+    "start": 121.871,
+    "end": 122.371
+   },
+   {
+    "w": "math",
+    "start": 122.371,
+    "end": 122.711
+   },
+   {
+    "w": "on",
+    "start": 122.711,
+    "end": 123.031
+   },
+   {
+    "w": "paper.",
+    "start": 123.031,
+    "end": 123.291
+   }
+  ]
+ },
+ {
+  "type": "section",
+  "title": "1889",
+  "start": 123.774
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "Nine years later, at Potsdam, Vogel and Scheiner photograph Algol's rainbow.",
+  "start": 123.774,
+  "end": 128.294,
+  "words": [
+   {
+    "w": "Nine",
+    "start": 123.774,
+    "end": 124.714
+   },
+   {
+    "w": "years",
+    "start": 124.714,
+    "end": 124.874
+   },
+   {
+    "w": "later,",
+    "start": 124.874,
+    "end": 125.194
+   },
+   {
+    "w": "at",
+    "start": 125.194,
+    "end": 125.374
+   },
+   {
+    "w": "Potsdam,",
+    "start": 125.374,
+    "end": 125.874
+   },
+   {
+    "w": "Vogel",
+    "start": 126.194,
+    "end": 126.374
+   },
+   {
+    "w": "and",
+    "start": 126.374,
+    "end": 126.534
+   },
+   {
+    "w": "Scheiner",
+    "start": 126.534,
+    "end": 126.834
+   },
+   {
+    "w": "photograph",
+    "start": 126.834,
+    "end": 127.374
+   },
+   {
+    "w": "Algol's",
+    "start": 127.374,
+    "end": 127.874
+   },
+   {
+    "w": "rainbow.",
+    "start": 127.874,
+    "end": 128.294
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "Light spread into colors can show if a star is moving. A little like the pitch of a siren going past.",
+  "start": 129.294,
+  "end": 134.034,
+  "words": [
+   {
+    "w": "Light",
+    "start": 129.294,
+    "end": 129.394
+   },
+   {
+    "w": "spread",
+    "start": 129.394,
+    "end": 129.714
+   },
+   {
+    "w": "into",
+    "start": 129.714,
+    "end": 129.954
+   },
+   {
+    "w": "colors",
+    "start": 129.954,
+    "end": 130.254
+   },
+   {
+    "w": "can",
+    "start": 130.254,
+    "end": 130.534
+   },
+   {
+    "w": "show",
+    "start": 130.534,
+    "end": 130.754
+   },
+   {
+    "w": "if",
+    "start": 130.754,
+    "end": 130.874
+   },
+   {
+    "w": "a",
+    "start": 130.874,
+    "end": 130.974
+   },
+   {
+    "w": "star",
+    "start": 130.974,
+    "end": 131.114
+   },
+   {
+    "w": "is",
+    "start": 131.114,
+    "end": 131.274
+   },
+   {
+    "w": "moving.",
+    "start": 131.274,
+    "end": 131.554
+   },
+   {
+    "w": "A",
+    "start": 132.054,
+    "end": 132.214
+   },
+   {
+    "w": "little",
+    "start": 132.214,
+    "end": 132.334
+   },
+   {
+    "w": "like",
+    "start": 132.334,
+    "end": 132.554
+   },
+   {
+    "w": "the",
+    "start": 132.554,
+    "end": 132.734
+   },
+   {
+    "w": "pitch",
+    "start": 132.734,
+    "end": 132.894
+   },
+   {
+    "w": "of",
+    "start": 132.894,
+    "end": 133.054
+   },
+   {
+    "w": "a",
+    "start": 133.054,
+    "end": 133.154
+   },
+   {
+    "w": "siren",
+    "start": 133.154,
+    "end": 133.434
+   },
+   {
+    "w": "going",
+    "start": 133.434,
+    "end": 133.714
+   },
+   {
+    "w": "past.",
+    "start": 133.714,
+    "end": 134.034
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "Before each wink, Algol is moving away from us. After each wink, it is coming back.",
+  "start": 134.634,
+  "end": 139.974,
+  "words": [
+   {
+    "w": "Before",
+    "start": 134.634,
+    "end": 134.894
+   },
+   {
+    "w": "each",
+    "start": 134.894,
+    "end": 135.114
+   },
+   {
+    "w": "wink,",
+    "start": 135.114,
+    "end": 135.394
+   },
+   {
+    "w": "Algol",
+    "start": 135.714,
+    "end": 135.874
+   },
+   {
+    "w": "is",
+    "start": 135.874,
+    "end": 136.054
+   },
+   {
+    "w": "moving",
+    "start": 136.054,
+    "end": 136.294
+   },
+   {
+    "w": "away",
+    "start": 136.294,
+    "end": 136.534
+   },
+   {
+    "w": "from",
+    "start": 136.534,
+    "end": 136.754
+   },
+   {
+    "w": "us.",
+    "start": 136.754,
+    "end": 137.014
+   },
+   {
+    "w": "After",
+    "start": 137.274,
+    "end": 137.594
+   },
+   {
+    "w": "each",
+    "start": 137.594,
+    "end": 138.294
+   },
+   {
+    "w": "wink,",
+    "start": 138.294,
+    "end": 138.614
+   },
+   {
+    "w": "it",
+    "start": 138.954,
+    "end": 139.234
+   },
+   {
+    "w": "is",
+    "start": 139.234,
+    "end": 139.374
+   },
+   {
+    "w": "coming",
+    "start": 139.374,
+    "end": 139.574
+   },
+   {
+    "w": "back.",
+    "start": 139.574,
+    "end": 139.974
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "Something is swinging it around. Guess one wins.",
+  "start": 140.534,
+  "end": 143.454,
+  "words": [
+   {
+    "w": "Something",
+    "start": 140.534,
+    "end": 140.754
+   },
+   {
+    "w": "is",
+    "start": 140.754,
+    "end": 140.974
+   },
+   {
+    "w": "swinging",
+    "start": 140.974,
+    "end": 141.214
+   },
+   {
+    "w": "it",
+    "start": 141.214,
+    "end": 141.574
+   },
+   {
+    "w": "around.",
+    "start": 141.574,
+    "end": 141.974
+   },
+   {
+    "w": "Guess",
+    "start": 142.694,
+    "end": 142.814
+   },
+   {
+    "w": "one",
+    "start": 142.814,
+    "end": 143.134
+   },
+   {
+    "w": "wins.",
+    "start": 143.134,
+    "end": 143.454
+   }
+  ]
+ },
+ {
+  "type": "section",
+  "title": "1910",
+  "start": 144.001
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "But is it dark?",
+  "start": 144.001,
+  "end": 146.241,
+  "words": [
+   {
+    "w": "But",
+    "start": 144.001,
+    "end": 144.741
+   },
+   {
+    "w": "is",
+    "start": 144.741,
+    "end": 145.841
+   },
+   {
+    "w": "it",
+    "start": 145.841,
+    "end": 145.961
+   },
+   {
+    "w": "dark?",
+    "start": 145.961,
+    "end": 146.241
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "In nineteen ten, Joel Stebbins points a selenium light meter at it.",
+  "start": 147.021,
+  "end": 150.741,
+  "words": [
+   {
+    "w": "In",
+    "start": 147.021,
+    "end": 147.141
+   },
+   {
+    "w": "nineteen",
+    "start": 147.141,
+    "end": 147.511
+   },
+   {
+    "w": "ten,",
+    "start": 147.511,
+    "end": 147.881
+   },
+   {
+    "w": "Joel",
+    "start": 148.321,
+    "end": 148.461
+   },
+   {
+    "w": "Stebbins",
+    "start": 148.461,
+    "end": 148.901
+   },
+   {
+    "w": "points",
+    "start": 148.901,
+    "end": 149.161
+   },
+   {
+    "w": "a",
+    "start": 149.161,
+    "end": 149.401
+   },
+   {
+    "w": "selenium",
+    "start": 149.401,
+    "end": 149.821
+   },
+   {
+    "w": "light",
+    "start": 149.821,
+    "end": 150.021
+   },
+   {
+    "w": "meter",
+    "start": 150.021,
+    "end": 150.241
+   },
+   {
+    "w": "at",
+    "start": 150.241,
+    "end": 150.501
+   },
+   {
+    "w": "it.",
+    "start": 150.501,
+    "end": 150.741
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "Between the big winks, he finds a tiny one. People had looked for it by eye, and never found it.",
+  "start": 151.081,
+  "end": 156.441,
+  "words": [
+   {
+    "w": "Between",
+    "start": 151.081,
+    "end": 151.341
+   },
+   {
+    "w": "the",
+    "start": 151.341,
+    "end": 151.541
+   },
+   {
+    "w": "big",
+    "start": 151.541,
+    "end": 151.761
+   },
+   {
+    "w": "winks,",
+    "start": 151.761,
+    "end": 152.121
+   },
+   {
+    "w": "he",
+    "start": 152.161,
+    "end": 152.341
+   },
+   {
+    "w": "finds",
+    "start": 152.341,
+    "end": 152.581
+   },
+   {
+    "w": "a",
+    "start": 152.581,
+    "end": 152.781
+   },
+   {
+    "w": "tiny",
+    "start": 152.781,
+    "end": 153.161
+   },
+   {
+    "w": "one.",
+    "start": 153.161,
+    "end": 153.341
+   },
+   {
+    "w": "People",
+    "start": 153.901,
+    "end": 154.121
+   },
+   {
+    "w": "had",
+    "start": 154.121,
+    "end": 154.321
+   },
+   {
+    "w": "looked",
+    "start": 154.321,
+    "end": 154.501
+   },
+   {
+    "w": "for",
+    "start": 154.501,
+    "end": 154.721
+   },
+   {
+    "w": "it",
+    "start": 154.721,
+    "end": 154.841
+   },
+   {
+    "w": "by",
+    "start": 154.841,
+    "end": 154.961
+   },
+   {
+    "w": "eye,",
+    "start": 154.961,
+    "end": 155.241
+   },
+   {
+    "w": "and",
+    "start": 155.241,
+    "end": 155.561
+   },
+   {
+    "w": "never",
+    "start": 155.561,
+    "end": 155.801
+   },
+   {
+    "w": "found",
+    "start": 155.801,
+    "end": 156.081
+   },
+   {
+    "w": "it.",
+    "start": 156.081,
+    "end": 156.441
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "That is Algol passing in front of its partner. So the partner must be glowing too.",
+  "start": 156.741,
+  "end": 161.061,
+  "words": [
+   {
+    "w": "That",
+    "start": 156.741,
+    "end": 156.901
+   },
+   {
+    "w": "is",
+    "start": 156.901,
+    "end": 157.121
+   },
+   {
+    "w": "Algol",
+    "start": 157.261,
+    "end": 157.541
+   },
+   {
+    "w": "passing",
+    "start": 157.541,
+    "end": 157.921
+   },
+   {
+    "w": "in",
+    "start": 157.921,
+    "end": 158.121
+   },
+   {
+    "w": "front",
+    "start": 158.121,
+    "end": 158.301
+   },
+   {
+    "w": "of",
+    "start": 158.301,
+    "end": 158.501
+   },
+   {
+    "w": "its",
+    "start": 158.501,
+    "end": 158.661
+   },
+   {
+    "w": "partner.",
+    "start": 158.661,
+    "end": 159.021
+   },
+   {
+    "w": "So",
+    "start": 159.521,
+    "end": 159.721
+   },
+   {
+    "w": "the",
+    "start": 159.721,
+    "end": 159.841
+   },
+   {
+    "w": "partner",
+    "start": 159.841,
+    "end": 160.141
+   },
+   {
+    "w": "must",
+    "start": 160.141,
+    "end": 160.361
+   },
+   {
+    "w": "be",
+    "start": 160.361,
+    "end": 160.541
+   },
+   {
+    "w": "glowing",
+    "start": 160.541,
+    "end": 160.781
+   },
+   {
+    "w": "too.",
+    "start": 160.781,
+    "end": 161.061
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "It is not a dark ball. It is a faint star.",
+  "start": 161.701,
+  "end": 164.241,
+  "words": [
+   {
+    "w": "It",
+    "start": 161.701,
+    "end": 161.881
+   },
+   {
+    "w": "is",
+    "start": 161.881,
+    "end": 162.021
+   },
+   {
+    "w": "not",
+    "start": 162.021,
+    "end": 162.361
+   },
+   {
+    "w": "a",
+    "start": 162.361,
+    "end": 162.561
+   },
+   {
+    "w": "dark",
+    "start": 162.561,
+    "end": 162.761
+   },
+   {
+    "w": "ball.",
+    "start": 162.761,
+    "end": 163.041
+   },
+   {
+    "w": "It",
+    "start": 163.381,
+    "end": 163.481
+   },
+   {
+    "w": "is",
+    "start": 163.481,
+    "end": 163.581
+   },
+   {
+    "w": "a",
+    "start": 163.581,
+    "end": 163.701
+   },
+   {
+    "w": "faint",
+    "start": 163.701,
+    "end": 163.881
+   },
+   {
+    "w": "star.",
+    "start": 163.881,
+    "end": 164.241
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "Two stars, waltzing around each other.",
+  "start": 164.241,
+  "end": 166.481,
+  "words": [
+   {
+    "w": "Two",
+    "start": 164.241,
+    "end": 164.861
+   },
+   {
+    "w": "stars,",
+    "start": 164.861,
+    "end": 165.281
+   },
+   {
+    "w": "waltzing",
+    "start": 165.281,
+    "end": 165.801
+   },
+   {
+    "w": "around",
+    "start": 165.801,
+    "end": 166.021
+   },
+   {
+    "w": "each",
+    "start": 166.021,
+    "end": 166.241
+   },
+   {
+    "w": "other.",
+    "start": 166.241,
+    "end": 166.481
+   }
+  ]
+ },
+ {
+  "type": "section",
+  "title": "THE TWIST",
+  "start": 169.27
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "And now it gets strange.",
+  "start": 169.27,
+  "end": 170.93,
+  "words": [
+   {
+    "w": "And",
+    "start": 169.27,
+    "end": 169.91
+   },
+   {
+    "w": "now",
+    "start": 169.91,
+    "end": 170.21
+   },
+   {
+    "w": "it",
+    "start": 170.21,
+    "end": 170.35
+   },
+   {
+    "w": "gets",
+    "start": 170.35,
+    "end": 170.51
+   },
+   {
+    "w": "strange.",
+    "start": 170.51,
+    "end": 170.93
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "The bright star is heavy. The faint star is light.",
+  "start": 171.69,
+  "end": 174.29,
+  "words": [
+   {
+    "w": "The",
+    "start": 171.69,
+    "end": 171.69
+   },
+   {
+    "w": "bright",
+    "start": 171.69,
+    "end": 172.03
+   },
+   {
+    "w": "star",
+    "start": 172.03,
+    "end": 172.39
+   },
+   {
+    "w": "is",
+    "start": 172.39,
+    "end": 172.59
+   },
+   {
+    "w": "heavy.",
+    "start": 172.59,
+    "end": 172.89
+   },
+   {
+    "w": "The",
+    "start": 173.25,
+    "end": 173.43
+   },
+   {
+    "w": "faint",
+    "start": 173.43,
+    "end": 173.63
+   },
+   {
+    "w": "star",
+    "start": 173.63,
+    "end": 173.89
+   },
+   {
+    "w": "is",
+    "start": 173.89,
+    "end": 174.03
+   },
+   {
+    "w": "light.",
+    "start": 174.03,
+    "end": 174.29
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "But the faint one is swollen up and old. And the heavy one still looks young.",
+  "start": 174.71,
+  "end": 179.09,
+  "words": [
+   {
+    "w": "But",
+    "start": 174.71,
+    "end": 175.03
+   },
+   {
+    "w": "the",
+    "start": 175.03,
+    "end": 175.23
+   },
+   {
+    "w": "faint",
+    "start": 175.23,
+    "end": 175.49
+   },
+   {
+    "w": "one",
+    "start": 175.49,
+    "end": 175.77
+   },
+   {
+    "w": "is",
+    "start": 175.77,
+    "end": 176.01
+   },
+   {
+    "w": "swollen",
+    "start": 176.01,
+    "end": 176.41
+   },
+   {
+    "w": "up",
+    "start": 176.41,
+    "end": 176.67
+   },
+   {
+    "w": "and",
+    "start": 176.67,
+    "end": 176.83
+   },
+   {
+    "w": "old.",
+    "start": 176.83,
+    "end": 177.07
+   },
+   {
+    "w": "And",
+    "start": 177.57,
+    "end": 177.71
+   },
+   {
+    "w": "the",
+    "start": 177.71,
+    "end": 177.83
+   },
+   {
+    "w": "heavy",
+    "start": 177.83,
+    "end": 178.07
+   },
+   {
+    "w": "one",
+    "start": 178.07,
+    "end": 178.29
+   },
+   {
+    "w": "still",
+    "start": 178.29,
+    "end": 178.59
+   },
+   {
+    "w": "looks",
+    "start": 178.59,
+    "end": 178.83
+   },
+   {
+    "w": "young.",
+    "start": 178.83,
+    "end": 179.09
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "That is backwards. Stars born together should grow old in order, the heaviest first.",
+  "start": 179.79,
+  "end": 184.97,
+  "words": [
+   {
+    "w": "That",
+    "start": 179.79,
+    "end": 179.95
+   },
+   {
+    "w": "is",
+    "start": 179.95,
+    "end": 180.11
+   },
+   {
+    "w": "backwards.",
+    "start": 180.11,
+    "end": 180.49
+   },
+   {
+    "w": "Stars",
+    "start": 181.53,
+    "end": 181.67
+   },
+   {
+    "w": "born",
+    "start": 181.67,
+    "end": 181.95
+   },
+   {
+    "w": "together",
+    "start": 181.95,
+    "end": 182.25
+   },
+   {
+    "w": "should",
+    "start": 182.25,
+    "end": 182.53
+   },
+   {
+    "w": "grow",
+    "start": 182.53,
+    "end": 182.71
+   },
+   {
+    "w": "old",
+    "start": 182.71,
+    "end": 183.07
+   },
+   {
+    "w": "in",
+    "start": 183.07,
+    "end": 183.25
+   },
+   {
+    "w": "order,",
+    "start": 183.25,
+    "end": 183.59
+   },
+   {
+    "w": "the",
+    "start": 184.15,
+    "end": 184.27
+   },
+   {
+    "w": "heaviest",
+    "start": 184.27,
+    "end": 184.65
+   },
+   {
+    "w": "first.",
+    "start": 184.65,
+    "end": 184.97
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "Imagine twins, where the lighter one has gray hair, and the heavier one is still a kid.",
+  "start": 185.39,
+  "end": 190.51,
+  "words": [
+   {
+    "w": "Imagine",
+    "start": 185.39,
+    "end": 185.79
+   },
+   {
+    "w": "twins,",
+    "start": 185.79,
+    "end": 186.17
+   },
+   {
+    "w": "where",
+    "start": 186.61,
+    "end": 186.97
+   },
+   {
+    "w": "the",
+    "start": 186.97,
+    "end": 187.21
+   },
+   {
+    "w": "lighter",
+    "start": 187.21,
+    "end": 187.47
+   },
+   {
+    "w": "one",
+    "start": 187.47,
+    "end": 187.75
+   },
+   {
+    "w": "has",
+    "start": 187.75,
+    "end": 188.01
+   },
+   {
+    "w": "gray",
+    "start": 188.01,
+    "end": 188.35
+   },
+   {
+    "w": "hair,",
+    "start": 188.35,
+    "end": 188.67
+   },
+   {
+    "w": "and",
+    "start": 188.67,
+    "end": 189.03
+   },
+   {
+    "w": "the",
+    "start": 189.03,
+    "end": 189.15
+   },
+   {
+    "w": "heavier",
+    "start": 189.15,
+    "end": 189.41
+   },
+   {
+    "w": "one",
+    "start": 189.41,
+    "end": 189.71
+   },
+   {
+    "w": "is",
+    "start": 189.71,
+    "end": 189.89
+   },
+   {
+    "w": "still",
+    "start": 189.89,
+    "end": 190.15
+   },
+   {
+    "w": "a",
+    "start": 190.15,
+    "end": 190.37
+   },
+   {
+    "w": "kid.",
+    "start": 190.37,
+    "end": 190.51
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "In nineteen fifty-five, an astronomer named Crawford cracks it.",
+  "start": 191.23,
+  "end": 194.97,
+  "words": [
+   {
+    "w": "In",
+    "start": 191.23,
+    "end": 191.41
+   },
+   {
+    "w": "nineteen",
+    "start": 191.41,
+    "end": 191.83
+   },
+   {
+    "w": "fifty-five,",
+    "start": 191.83,
+    "end": 192.25
+   },
+   {
+    "w": "an",
+    "start": 192.77,
+    "end": 192.89
+   },
+   {
+    "w": "astronomer",
+    "start": 192.89,
+    "end": 193.27
+   },
+   {
+    "w": "named",
+    "start": 193.27,
+    "end": 193.73
+   },
+   {
+    "w": "Crawford",
+    "start": 193.73,
+    "end": 194.13
+   },
+   {
+    "w": "cracks",
+    "start": 194.13,
+    "end": 194.57
+   },
+   {
+    "w": "it.",
+    "start": 194.57,
+    "end": 194.97
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "The faint star used to be the heavy one.",
+  "start": 194.97,
+  "end": 197.69,
+  "words": [
+   {
+    "w": "The",
+    "start": 194.97,
+    "end": 195.47
+   },
+   {
+    "w": "faint",
+    "start": 195.47,
+    "end": 195.73
+   },
+   {
+    "w": "star",
+    "start": 195.73,
+    "end": 196.07
+   },
+   {
+    "w": "used",
+    "start": 196.07,
+    "end": 196.39
+   },
+   {
+    "w": "to",
+    "start": 196.39,
+    "end": 196.59
+   },
+   {
+    "w": "be",
+    "start": 196.59,
+    "end": 196.73
+   },
+   {
+    "w": "the",
+    "start": 196.73,
+    "end": 197.17
+   },
+   {
+    "w": "heavy",
+    "start": 197.17,
+    "end": 197.39
+   },
+   {
+    "w": "one.",
+    "start": 197.39,
+    "end": 197.69
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "It grew old first. It swelled up. And it spilled.",
+  "start": 198.17,
+  "end": 201.49,
+  "words": [
+   {
+    "w": "It",
+    "start": 198.17,
+    "end": 198.43
+   },
+   {
+    "w": "grew",
+    "start": 198.43,
+    "end": 198.69
+   },
+   {
+    "w": "old",
+    "start": 198.69,
+    "end": 199.13
+   },
+   {
+    "w": "first.",
+    "start": 199.13,
+    "end": 199.49
+   },
+   {
+    "w": "It",
+    "start": 200.01,
+    "end": 200.01
+   },
+   {
+    "w": "swelled",
+    "start": 200.01,
+    "end": 200.31
+   },
+   {
+    "w": "up.",
+    "start": 200.31,
+    "end": 200.59
+   },
+   {
+    "w": "And",
+    "start": 200.59,
+    "end": 201.09
+   },
+   {
+    "w": "it",
+    "start": 201.09,
+    "end": 201.19
+   },
+   {
+    "w": "spilled.",
+    "start": 201.19,
+    "end": 201.49
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "Its outer layers poured away, and its partner caught some of them.",
+  "start": 202.01,
+  "end": 205.41,
+  "words": [
+   {
+    "w": "Its",
+    "start": 202.01,
+    "end": 202.21
+   },
+   {
+    "w": "outer",
+    "start": 202.21,
+    "end": 202.53
+   },
+   {
+    "w": "layers",
+    "start": 202.53,
+    "end": 202.89
+   },
+   {
+    "w": "poured",
+    "start": 202.89,
+    "end": 203.15
+   },
+   {
+    "w": "away,",
+    "start": 203.15,
+    "end": 203.43
+   },
+   {
+    "w": "and",
+    "start": 203.89,
+    "end": 204.03
+   },
+   {
+    "w": "its",
+    "start": 204.03,
+    "end": 204.19
+   },
+   {
+    "w": "partner",
+    "start": 204.19,
+    "end": 204.55
+   },
+   {
+    "w": "caught",
+    "start": 204.55,
+    "end": 204.81
+   },
+   {
+    "w": "some",
+    "start": 204.81,
+    "end": 205.03
+   },
+   {
+    "w": "of",
+    "start": 205.03,
+    "end": 205.17
+   },
+   {
+    "w": "them.",
+    "start": 205.17,
+    "end": 205.41
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "One star has been feeding the other.",
+  "start": 206.69,
+  "end": 208.59,
+  "words": [
+   {
+    "w": "One",
+    "start": 206.69,
+    "end": 207.09
+   },
+   {
+    "w": "star",
+    "start": 207.09,
+    "end": 207.39
+   },
+   {
+    "w": "has",
+    "start": 207.39,
+    "end": 207.59
+   },
+   {
+    "w": "been",
+    "start": 207.59,
+    "end": 207.73
+   },
+   {
+    "w": "feeding",
+    "start": 207.73,
+    "end": 207.99
+   },
+   {
+    "w": "the",
+    "start": 207.99,
+    "end": 208.31
+   },
+   {
+    "w": "other.",
+    "start": 208.31,
+    "end": 208.59
+   }
+  ]
+ },
+ {
+  "type": "section",
+  "title": "2012",
+  "start": 209.203
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "In all that time, nobody had actually seen it. To your eye, Algol is one dot.",
+  "start": 209.203,
+  "end": 215.643,
+  "words": [
+   {
+    "w": "In",
+    "start": 209.203,
+    "end": 210.443
+   },
+   {
+    "w": "all",
+    "start": 210.443,
+    "end": 210.743
+   },
+   {
+    "w": "that",
+    "start": 210.743,
+    "end": 211.023
+   },
+   {
+    "w": "time,",
+    "start": 211.023,
+    "end": 211.443
+   },
+   {
+    "w": "nobody",
+    "start": 211.743,
+    "end": 211.863
+   },
+   {
+    "w": "had",
+    "start": 211.863,
+    "end": 212.183
+   },
+   {
+    "w": "actually",
+    "start": 212.183,
+    "end": 212.523
+   },
+   {
+    "w": "seen",
+    "start": 212.523,
+    "end": 212.803
+   },
+   {
+    "w": "it.",
+    "start": 212.803,
+    "end": 213.123
+   },
+   {
+    "w": "To",
+    "start": 213.603,
+    "end": 213.703
+   },
+   {
+    "w": "your",
+    "start": 213.703,
+    "end": 213.923
+   },
+   {
+    "w": "eye,",
+    "start": 213.923,
+    "end": 214.263
+   },
+   {
+    "w": "Algol",
+    "start": 214.783,
+    "end": 214.923
+   },
+   {
+    "w": "is",
+    "start": 214.923,
+    "end": 215.123
+   },
+   {
+    "w": "one",
+    "start": 215.123,
+    "end": 215.423
+   },
+   {
+    "w": "dot.",
+    "start": 215.423,
+    "end": 215.643
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "Then astronomers link four telescopes into one giant eye.",
+  "start": 216.243,
+  "end": 219.663,
+  "words": [
+   {
+    "w": "Then",
+    "start": 216.243,
+    "end": 216.463
+   },
+   {
+    "w": "astronomers",
+    "start": 216.463,
+    "end": 216.883
+   },
+   {
+    "w": "link",
+    "start": 216.883,
+    "end": 217.303
+   },
+   {
+    "w": "four",
+    "start": 217.303,
+    "end": 217.723
+   },
+   {
+    "w": "telescopes",
+    "start": 217.723,
+    "end": 218.243
+   },
+   {
+    "w": "into",
+    "start": 218.243,
+    "end": 218.543
+   },
+   {
+    "w": "one",
+    "start": 218.543,
+    "end": 218.923
+   },
+   {
+    "w": "giant",
+    "start": 218.923,
+    "end": 219.223
+   },
+   {
+    "w": "eye.",
+    "start": 219.223,
+    "end": 219.663
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "And they watch the stars of Algol go round.",
+  "start": 220.143,
+  "end": 222.563,
+  "words": [
+   {
+    "w": "And",
+    "start": 220.143,
+    "end": 220.363
+   },
+   {
+    "w": "they",
+    "start": 220.363,
+    "end": 220.523
+   },
+   {
+    "w": "watch",
+    "start": 220.523,
+    "end": 220.823
+   },
+   {
+    "w": "the",
+    "start": 220.823,
+    "end": 221.143
+   },
+   {
+    "w": "stars",
+    "start": 221.143,
+    "end": 221.383
+   },
+   {
+    "w": "of",
+    "start": 221.383,
+    "end": 221.603
+   },
+   {
+    "w": "Algol",
+    "start": 221.603,
+    "end": 221.943
+   },
+   {
+    "w": "go",
+    "start": 221.943,
+    "end": 222.223
+   },
+   {
+    "w": "round.",
+    "start": 222.223,
+    "end": 222.563
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "There is the big star. There is the swollen one, circling it.",
+  "start": 223.363,
+  "end": 228.503,
+  "words": [
+   {
+    "w": "There",
+    "start": 223.363,
+    "end": 223.723
+   },
+   {
+    "w": "is",
+    "start": 223.723,
+    "end": 224.003
+   },
+   {
+    "w": "the",
+    "start": 224.003,
+    "end": 224.223
+   },
+   {
+    "w": "big",
+    "start": 224.223,
+    "end": 224.403
+   },
+   {
+    "w": "star.",
+    "start": 224.403,
+    "end": 224.723
+   },
+   {
+    "w": "There",
+    "start": 225.363,
+    "end": 225.643
+   },
+   {
+    "w": "is",
+    "start": 225.643,
+    "end": 225.863
+   },
+   {
+    "w": "the",
+    "start": 225.863,
+    "end": 226.303
+   },
+   {
+    "w": "swollen",
+    "start": 226.303,
+    "end": 226.603
+   },
+   {
+    "w": "one,",
+    "start": 226.603,
+    "end": 227.003
+   },
+   {
+    "w": "circling",
+    "start": 227.463,
+    "end": 227.823
+   },
+   {
+    "w": "it.",
+    "start": 228.203,
+    "end": 228.503
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "And farther out, a third star, circling them both.",
+  "start": 228.923,
+  "end": 232.003,
+  "words": [
+   {
+    "w": "And",
+    "start": 228.923,
+    "end": 229.083
+   },
+   {
+    "w": "farther",
+    "start": 229.083,
+    "end": 229.303
+   },
+   {
+    "w": "out,",
+    "start": 229.303,
+    "end": 229.663
+   },
+   {
+    "w": "a",
+    "start": 230.143,
+    "end": 230.263
+   },
+   {
+    "w": "third",
+    "start": 230.263,
+    "end": 230.463
+   },
+   {
+    "w": "star,",
+    "start": 230.463,
+    "end": 230.863
+   },
+   {
+    "w": "circling",
+    "start": 231.023,
+    "end": 231.403
+   },
+   {
+    "w": "them",
+    "start": 231.403,
+    "end": 231.763
+   },
+   {
+    "w": "both.",
+    "start": 231.763,
+    "end": 232.003
+   }
+  ]
+ },
+ {
+  "type": "section",
+  "title": "BACK HOME",
+  "start": 234.939
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "So if you find the Demon Star tonight, remember.",
+  "start": 234.939,
+  "end": 237.799,
+  "words": [
+   {
+    "w": "So",
+    "start": 234.939,
+    "end": 235.539
+   },
+   {
+    "w": "if",
+    "start": 235.599,
+    "end": 235.679
+   },
+   {
+    "w": "you",
+    "start": 235.679,
+    "end": 235.779
+   },
+   {
+    "w": "find",
+    "start": 235.779,
+    "end": 236.179
+   },
+   {
+    "w": "the",
+    "start": 236.179,
+    "end": 236.419
+   },
+   {
+    "w": "Demon",
+    "start": 236.419,
+    "end": 236.679
+   },
+   {
+    "w": "Star",
+    "start": 236.679,
+    "end": 236.919
+   },
+   {
+    "w": "tonight,",
+    "start": 236.919,
+    "end": 237.279
+   },
+   {
+    "w": "remember.",
+    "start": 237.619,
+    "end": 237.799
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "It is not a demon. And it is not one star. It is three.",
+  "start": 238.279,
+  "end": 241.859,
+  "words": [
+   {
+    "w": "It",
+    "start": 238.279,
+    "end": 238.439
+   },
+   {
+    "w": "is",
+    "start": 238.439,
+    "end": 238.539
+   },
+   {
+    "w": "not",
+    "start": 238.539,
+    "end": 238.719
+   },
+   {
+    "w": "a",
+    "start": 238.719,
+    "end": 238.859
+   },
+   {
+    "w": "demon.",
+    "start": 238.859,
+    "end": 239.079
+   },
+   {
+    "w": "And",
+    "start": 239.519,
+    "end": 239.779
+   },
+   {
+    "w": "it",
+    "start": 239.779,
+    "end": 239.879
+   },
+   {
+    "w": "is",
+    "start": 239.879,
+    "end": 239.959
+   },
+   {
+    "w": "not",
+    "start": 239.959,
+    "end": 240.159
+   },
+   {
+    "w": "one",
+    "start": 240.159,
+    "end": 240.459
+   },
+   {
+    "w": "star.",
+    "start": 240.459,
+    "end": 240.799
+   },
+   {
+    "w": "It",
+    "start": 241.179,
+    "end": 241.479
+   },
+   {
+    "w": "is",
+    "start": 241.479,
+    "end": 241.619
+   },
+   {
+    "w": "three.",
+    "start": 241.619,
+    "end": 241.859
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "When it winks, that is one star slipping in front of another.",
+  "start": 242.399,
+  "end": 246.299,
+  "words": [
+   {
+    "w": "When",
+    "start": 242.399,
+    "end": 242.679
+   },
+   {
+    "w": "it",
+    "start": 242.679,
+    "end": 242.839
+   },
+   {
+    "w": "winks,",
+    "start": 242.839,
+    "end": 243.199
+   },
+   {
+    "w": "that",
+    "start": 243.519,
+    "end": 243.839
+   },
+   {
+    "w": "is",
+    "start": 243.839,
+    "end": 244.019
+   },
+   {
+    "w": "one",
+    "start": 244.019,
+    "end": 244.399
+   },
+   {
+    "w": "star",
+    "start": 244.399,
+    "end": 244.759
+   },
+   {
+    "w": "slipping",
+    "start": 244.759,
+    "end": 245.239
+   },
+   {
+    "w": "in",
+    "start": 245.239,
+    "end": 245.559
+   },
+   {
+    "w": "front",
+    "start": 245.559,
+    "end": 245.719
+   },
+   {
+    "w": "of",
+    "start": 245.719,
+    "end": 245.939
+   },
+   {
+    "w": "another.",
+    "start": 245.939,
+    "end": 246.299
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "And that light left Algol almost a hundred years ago.",
+  "start": 246.859,
+  "end": 249.759,
+  "words": [
+   {
+    "w": "And",
+    "start": 246.859,
+    "end": 247.119
+   },
+   {
+    "w": "that",
+    "start": 247.119,
+    "end": 247.319
+   },
+   {
+    "w": "light",
+    "start": 247.319,
+    "end": 247.559
+   },
+   {
+    "w": "left",
+    "start": 247.559,
+    "end": 247.859
+   },
+   {
+    "w": "Algol",
+    "start": 247.859,
+    "end": 248.239
+   },
+   {
+    "w": "almost",
+    "start": 248.239,
+    "end": 248.679
+   },
+   {
+    "w": "a",
+    "start": 248.679,
+    "end": 248.919
+   },
+   {
+    "w": "hundred",
+    "start": 248.919,
+    "end": 249.239
+   },
+   {
+    "w": "years",
+    "start": 249.239,
+    "end": 249.479
+   },
+   {
+    "w": "ago.",
+    "start": 249.479,
+    "end": 249.759
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "You can watch it with your own eyes, just like a teenager did, more than two hundred and forty years ago.",
+  "start": 250.639,
+  "end": 256.499,
+  "words": [
+   {
+    "w": "You",
+    "start": 250.639,
+    "end": 251.059
+   },
+   {
+    "w": "can",
+    "start": 251.059,
+    "end": 251.239
+   },
+   {
+    "w": "watch",
+    "start": 251.239,
+    "end": 251.479
+   },
+   {
+    "w": "it",
+    "start": 251.479,
+    "end": 251.699
+   },
+   {
+    "w": "with",
+    "start": 251.699,
+    "end": 251.959
+   },
+   {
+    "w": "your",
+    "start": 251.959,
+    "end": 252.139
+   },
+   {
+    "w": "own",
+    "start": 252.139,
+    "end": 252.399
+   },
+   {
+    "w": "eyes,",
+    "start": 252.399,
+    "end": 252.799
+   },
+   {
+    "w": "just",
+    "start": 253.059,
+    "end": 253.279
+   },
+   {
+    "w": "like",
+    "start": 253.279,
+    "end": 253.499
+   },
+   {
+    "w": "a",
+    "start": 253.499,
+    "end": 253.639
+   },
+   {
+    "w": "teenager",
+    "start": 253.639,
+    "end": 253.939
+   },
+   {
+    "w": "did,",
+    "start": 253.939,
+    "end": 254.339
+   },
+   {
+    "w": "more",
+    "start": 254.599,
+    "end": 254.779
+   },
+   {
+    "w": "than",
+    "start": 254.779,
+    "end": 254.979
+   },
+   {
+    "w": "two",
+    "start": 254.979,
+    "end": 255.114
+   },
+   {
+    "w": "hundred",
+    "start": 255.114,
+    "end": 255.249
+   },
+   {
+    "w": "and",
+    "start": 255.249,
+    "end": 255.384
+   },
+   {
+    "w": "forty",
+    "start": 255.384,
+    "end": 255.519
+   },
+   {
+    "w": "years",
+    "start": 255.519,
+    "end": 256.179
+   },
+   {
+    "w": "ago.",
+    "start": 256.179,
+    "end": 256.499
+   }
+  ]
+ },
+ {
+  "type": "line",
+  "speaker": "NARRATOR",
+  "text": "Go on. Wink back.",
+  "start": 256.879,
+  "end": 258.079,
+  "words": [
+   {
+    "w": "Go",
+    "start": 256.879,
+    "end": 257.019
+   },
+   {
+    "w": "on.",
+    "start": 257.019,
+    "end": 257.279
+   },
+   {
+    "w": "Wink",
+    "start": 257.279,
+    "end": 257.779
+   },
+   {
+    "w": "back.",
+    "start": 257.779,
+    "end": 258.079
+   }
+  ]
+ }
+]

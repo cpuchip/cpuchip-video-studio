@@ -1,0 +1,13 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<script type="module">
+// render.mjs loads this page, calls window.setup(data) with {timeline, beats, shots}, then window.frame(t) per frame.
+import { Engine } from './engine.js';
+import scenes, { preloads } from './scenes/index.js';
+let engine = null;
+window.setup = async (data) => { for (const p of preloads) await p(); engine = new Engine(data, scenes); return true; };   // images first (askkit.js)
+window.frame = (t) => { engine.render(t); return engine.pixels(); };
+window.ready = true;
+</script></body></html>

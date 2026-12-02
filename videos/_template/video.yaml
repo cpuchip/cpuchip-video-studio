@@ -1,0 +1,4 @@
+# A new video: copy this folder to videos/<slug>/ and fill it in (docs/PIPELINE.md).
+title: My video
+link: ""          # where it is published, once it is
+audio: build/audio.wav   # the mix laid under a render; null for a silent render

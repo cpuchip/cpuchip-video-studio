@@ -1,0 +1,60 @@
+# Film 1, "Why does that star wink?": one shot a beat of the script (script.md), each a scene module in
+# engine/scenes/algol_*.js. A shot starts a second before its section's first word. Until draft 12 each opened from
+# black and closed to black (skyhud.curtain), a blink of dark between sections; since 2026-11-21 every join cross-fades
+# (`xfade`, 0.8 s, 1.0 into the credits) as the music videos do (cpuchip: "now I am noticing the fade to black ... Did we
+# do fades between segments in the music video?"). Only the opening rises from black.
+shots:
+  - {from: 0, scene: algol_open}
+  - {from: "section:FIND IT", scene: algol_find, shift: -0.7, xfade: 0.8}
+  - {from: "section:1669", scene: algol_1669, shift: -0.7, xfade: 0.8}
+  - from: "section:1782"
+    scene: algol_1782
+    shift: -0.7
+    # as in the music videos (cpuchip on draft 9, 2026-11-21: "delay the first dim to that event with sound fx" and "the
+    # clock goes gittery for the next couple of cycles, we fixed it in the music videos to be smooth"): the first, slow wink
+    # is the narrated one, down from "fades", least on "Then", back as long again; its ring (and the wink in the sound track) on
+    # that least, no dip on "catches"; the dial turns smoothly, its next wink on "every two days" (one turn 1.52 s, so
+    # the sound track's wink on that word is 1.52 s apart: change both if the reading changes)
+    smooth_dial: true
+    down_at: "word:Algol fades for nearly|fades"
+    up_at: "word:Algol fades for nearly|Then"
+    ring_at: "word:Algol fades for nearly|Then@-0.15"
+    dial_wink_at: "word:And it does it again|days"
+    xfade: 0.8
+  - {from: "section:TWO GUESSES", scene: algol_guesses, shift: -0.7, xfade: 0.8}
+  - {from: "section:1880", scene: algol_1880, shift: -0.7, xfade: 0.8}
+  - {from: "section:1889", scene: algol_1889, shift: -0.7, xfade: 0.8}
+  - {from: "section:1910", scene: algol_1910, shift: -0.7, xfade: 0.8}
+  - {from: "section:THE TWIST", scene: algol_twist, shift: -0.7, no_graph: true, xfade: 0.8}   # as in the songs: the graph sat still 24 s (2026-11-18)
+  - {from: "section:2012", scene: algol_2012, shift: -0.7, dome_left: true, xfade: 0.8}   # the CHARA photograph on the left, up while the model and
+                                                                             # the real images play, as in the music videos (cpuchip on draft 9, 2026-11-21)
+  - {from: "section:BACK HOME", scene: algol_home, shift: -0.7, xfade: 0.8}
+  - from: "end:-14"
+    scene: sky_credits
+    xfade: 1.0
+    title: "Why Does That Star Wink?"
+    pages:
+      - - ["THE STORY", "from \"Why does Algol wink?\", astrometrics.cpuchip.net, where every finding links to its source"]
+        - ["THE STARS", "SAO Star Catalog (Smithsonian Astrophysical Observatory, 1966); 181,809 stars to magnitude 9"]
+        - ["THE NAMES", "IAU Working Group on Star Names; constellation lines are our own"]
+        - ["THE MODEL", "masses and temperatures: Kolbas et al. 2015. Sizes and orbits: Baron et al. 2012, as Wikipedia gives them"]
+        - ["", "light curve of 1880: E. C. Pickering, Proc. Amer. Acad. 16. Everything drawn in space is a model, not a photograph"]
+        - ["THE DISTANCE", "29 to 30 parsecs, from radio interferometry (Xu et al. 2019); our arithmetic"]
+        - ["THE FINDINGS", "Montanari 1669 · Goodricke 1783 · Pickering 1880 · Vogel and Scheiner 1889 · Stebbins 1910"]
+        - ["", "Crawford 1955 · Kippenhahn and Weigert 1967 · Baron and colleagues 2012 · Kolbas and colleagues 2015"]
+        - ["THE VOICE", "a real reading, recorded at home; no synthetic voice"]   # since draft 7 (2026-11-21) the narration is his own reading; drafts 7 and 8 still said "synthetic"
+        - ["THE SOUND", "tones made in code; no samples"]
+        - ["THE PICTURE", "drawn in code with three.js; no generated images"]
+      - - ["THE SKY", "The Milky Way panorama: ESO/S. Brunier (CC BY 4.0), turned to fit the catalogue's stars; a planet in it removed"]
+        - ["THE STAR CARD", "Sidney Hall, Urania's Mirror, 1825 · Library of Congress · restored by Adam Cuerden"]
+        - ["THE PAGES", "Philosophical Transactions of the Royal Society, vol. 73, 1783 · Biodiversity Heritage Library,"]
+        - ["", "contributed by the Natural History Museum Library, London"]
+        - ["", "E. C. Pickering, Proceedings of the American Academy of Arts and Sciences 16, 1880 · Biodiversity Heritage"]
+        - ["", "Library, contributed by the MBLWHOI Library"]
+        - ["", "J. Stebbins, The Astrophysical Journal 32, 185 (1910)"]
+        - ["THE REAL IMAGES", "Algol with the CHARA interferometer: Dr Fabien Baron, Dept. of Astronomy, University of Michigan · CC BY-SA 3.0"]
+        - ["THE PORTRAITS", "John Goodricke: James Scouler, about 1785 · Royal Astronomical Society.   E. C. Pickering: Bain News Service · Library of Congress"]
+        - ["", "H. C. Vogel: photo Selle & Kuntze, Potsdam · from H. Macpherson, Astronomers of To-day, 1905"]
+        - ["THE PLACES", "Harvard College Observatory, c. 1899"]
+        - ["", "Potsdam: postcard, c. 1900 · Zeno.org.   The CHARA Array: NOIRLab/NSF/AURA (CC BY 4.0)"]
+        - ["", "Old works are in the public domain; photographs of them are shown as found, cropped"]

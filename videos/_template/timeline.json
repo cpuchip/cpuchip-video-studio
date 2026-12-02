@@ -1,0 +1,4 @@
+[
+ {"type": "section", "title": "OPEN", "start": 0.0, "end": 10.0},
+ {"type": "line", "speaker": "SOLO", "text": "The first line, timed to the audio.", "start": 1.0, "end": 4.0}
+]

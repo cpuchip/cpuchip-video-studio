@@ -1,0 +1,189 @@
+[
+ {
+  "file": "perseus_urania.jpg",
+  "what": "Urania's Mirror (London, 1825), plate 6, \"Perseus and Caput Medusae\": hand-coloured etching, Perseus holding the head of Medusa; the star in the head is lettered \"Algol\", \"β\", \"var.\"",
+  "creator": "Sidney Hall (etcher); restored by Adam Cuerden",
+  "date_made": "1825",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania%27s_Mirror_-_Perseus.jpg",
+  "licence_field": "Public domain",
+  "credit_line": "Sidney Hall, Urania's Mirror, 1825 · Library of Congress · restored by Adam Cuerden",
+  "read_on": "2026-11-13",
+  "notes": "Commons API: LicenseShortName \"Public domain\", UsageTerms \"Public domain\", Artist \"Sidney Hall / Adam Cuerden\", DateTimeOriginal \"1825\", source Library of Congress digital ID cph.3g10055. The file page says: \"The restorationist, Adam Cuerden, requests attribution.\" Library of Congress record 2002695399, read the same day: \"No known restrictions on publication in the U.S. Use elsewhere may be restricted by other countries' laws.\" The public-domain claim for this scan is the US rule for faithful reproductions of old flat works (a photograph or scan of a public-domain flat work gets no new copyright in the US); other countries may differ. Downloaded through Special:FilePath with width=1600; Wikimedia served its nearest standard size, 1920 px wide. ORIENTATION: drawn as seen from Earth. The card carries its own compass (N up, E at left, W at right); Auriga and Capella are at the left, Andromeda and Cassiopeia at the right. No coordinate grid; star places are approximate (Mirfak to Algol on the card is not to the true bearing), so fit it to the real stars by hand. Measured on this 1920x1344 copy from a gridded crop, about +-10 px: Algol near (915, 787), Mirfak (lettered Algenib) near (897, 472)."
+ },
+ {
+  "file": "perseus_hevelius.jpg",
+  "what": "Johannes Hevelius, Firmamentum Sobiescianum sive Uranographia, the Perseus plate, a hand-coloured copy (the dealer's listing calls it \"stars heightened in gold\"); Perseus from behind, holding the head of Medusa",
+  "creator": "Johannes Hevelius",
+  "date_made": "1687 (the Commons date field; the atlas was published in 1690)",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Johannes_Hevelius_-_Perseus.jpg",
+  "licence_field": "Public domain",
+  "credit_line": "Johannes Hevelius, Uranographia, 1690",
+  "read_on": "2026-11-13",
+  "notes": "Commons API: LicenseShortName \"Public domain\", UsageTerms \"Public domain\", Artist \"Johannes Hevelius\", DateTimeOriginal \"1687\", Credit (source) https://www.raremaps.com/gallery/detail/28576/perseus-stars-heightened-in-gold-hevelius (a map dealer's listing, Barry Lawrence Ruderman Antique Maps; that page was not read). Licence tag on the file page: PD-old-70-1923. The public-domain claim for this scan is the US rule for faithful reproductions of old flat works (a photograph or scan of a public-domain flat work gets no new copyright in the US); other countries may differ. Downloaded through Special:FilePath with width=1600; Wikimedia served its nearest standard size, 1920 px wide. ORIENTATION: MIRRORED, as on a globe seen from outside. Read on the plate: the bottom scale is ecliptic longitude and runs Taurus 10, 15, 20, 25, 30 then Gemini 5 ... 25 from LEFT to RIGHT (on the sky longitude grows to the left); Andromeda is at the left and Auriga at the right, the reverse of the sky. The grid is ecliptic (\"Longitudo\", \"Latitudo\"), so up is ecliptic north, not celestial north. To lay it on the real sky, flip it left-right (the lettering then reads backwards). Stars carry no letters. Measured on this 1920x1593 copy, about +-10 px: the largest star in Medusa's head is near (743, 938); taking it for Algol is an inference, supported by the plate's scales (about Taurus 22 deg, latitude about +22 deg)."
+ },
+ {
+  "file": "perseus_bayer.jpg",
+  "what": "Johann Bayer, Uranometria (Augsburg, 1603), the Perseus plate (\"Tabula undecima\"): uncoloured engraving, Perseus with the head of Medusa, stars lettered (Algol is β)",
+  "creator": "Johann Bayer (the Commons author field: \"Bayer, Johann [1572-1625]\")",
+  "date_made": "1603",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Perseus_Uranometria.jpg",
+  "licence_field": "Public domain",
+  "credit_line": "Johann Bayer, Uranometria, 1603 · ETH-Bibliothek Zürich (e-rara)",
+  "read_on": "2026-11-13",
+  "notes": "Commons API: LicenseShortName \"Public domain\", UsageTerms \"Public domain\", Artist \"Bayer, Johann [1572-1625]\", DateTimeOriginal \"1603\", Credit (source) https://www.e-rara.ch/zut/content/zoom/77457. Licence tag on the file page: PD-old-70. e-rara's own terms were NOT read: its pages returned a 12 KB interstitial to a plain client, so the library named in the credit line is taken from the source URL's path, not from a page I read. The public-domain claim for this scan is the US rule for faithful reproductions of old flat works (a photograph or scan of a public-domain flat work gets no new copyright in the US); other countries may differ. Downloaded through Special:FilePath with width=1600; Wikimedia served its nearest standard size, 1920 px wide. The scan shows the letterpress of the back of the leaf through the paper (mirror-image text behind the figure). ORIENTATION: as seen from Earth. Read on the plate: the top and bottom scales are ecliptic longitude and DEcrease from left to right (Gemini at the left, Taurus at the right), so longitude grows to the left as on the sky; the grid is ecliptic, up is ecliptic north. Measured on this 1920x1440 copy, about +-10 px: Algol (β) near (1240, 818), Mirfak (α) near (1065, 545); that offset matches the two stars' real ecliptic offset at about 34 px per degree (my computation from catalogue positions)."
+ },
+ {
+  "file": "pickering_bain.jpg",
+  "what": "Portrait photograph of Edward Charles Pickering (1846-1919), from a glass negative; the negative is lettered \"PROF. E. C. PICKERING\"",
+  "creator": "Bain News Service (publisher); photographer not named",
+  "date_made": "not recorded (Library of Congress: \"[no date recorded on caption card]\"); he died in 1919",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Prof._E.C._Pickering_LCCN2014686043.jpg",
+  "licence_field": "Public domain",
+  "credit_line": "Bain News Service · Library of Congress",
+  "read_on": "2026-11-13",
+  "notes": "Commons API: LicenseShortName \"Public domain\", UsageTerms \"Public domain\", Artist \"Bain News Service, publisher\", no date, source Library of Congress https://www.loc.gov/pictures/item/2014686043/. Licence tags on the file page: PD-Bain and PD-US-no notice. Library of Congress record read the same day: \"No known restrictions on publication. For more information, see George Grantham Bain Collection - Rights and Restrictions Information\"; call number LC-B2- 1177-16, reproduction number LC-DIG-ggbain-06050. Downloaded through Special:FilePath with width=1174; Wikimedia served 1280x1744."
+ },
+ {
+  "file": "vogel_1905.jpg",
+  "what": "Portrait photograph of Hermann Carl Vogel (1841-1907), the plate facing page 129 of Hector Macpherson, \"Astronomers of To-day and Their Work\" (London and Edinburgh: Gall & Inglis, 1905); the whole page, with its printed caption",
+  "creator": "Selle & Kuntze, Potsdam & Spandau (printed under the plate: \"(Photo. by Selle & Kuntze, Potsdam & Spandau.)\")",
+  "date_made": "published 1905; the photograph is undated",
+  "source_page": "https://archive.org/details/astronomersoftod00macprich/page/n169/mode/1up",
+  "licence_field": "NOT_IN_COPYRIGHT",
+  "credit_line": "Photo: Selle & Kuntze, Potsdam · from H. Macpherson, Astronomers of To-day, 1905",
+  "read_on": "2026-11-13",
+  "notes": "Page image from the Internet Archive item astronomersoftod00macprich (University of California Libraries copy), book-reader leaf n169, fetched 1600 px high from https://iiif.archive.org/image/iiif/3/astronomersoftod00macprich%2fastronomersoftod00macprich_jp2.zip%2fastronomersoftod00macprich_jp2%2fastronomersoftod00macprich_0170.jp2/full/,1600/0/default.jpg (the jp2 file number is the leaf number plus one). licence_field is the item's own metadata field \"possible-copyright-status\". Public domain in the US by age (published 1905). Germany's term runs from the photographer's death, which I did not establish. The same plate is on Commons at 317x461 as File:Vogel_Hermann_Carl.jpg (\"Public domain\")."
+ },
+ {
+  "file": "harvard_obs_stereo.jpg",
+  "what": "Stereoscopic card, \"Cambridge, Mass. The Astronomical Observatory\": Harvard College Observatory seen from the road, the great dome among bare trees; two near-identical halves side by side on the card mount",
+  "creator": "unknown (the Commons author field: \"Unknown artist\")",
+  "date_made": "undated; the collection's range is \"1859?-1910?\"",
+  "source_page": "https://commons.wikimedia.org/wiki/File:The_astronomical_observatory,_Cambridge,_Mass,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "licence_field": "Public domain",
+  "credit_line": "Robert N. Dennis collection of stereoscopic views · The New York Public Library",
+  "read_on": "2026-11-13",
+  "notes": "Commons API: LicenseShortName \"Public domain\", UsageTerms \"Public domain\", Artist \"Unknown artist\", Credit: \"This image is available from the New York Public Library's Digital Library under the digital ID G90F228_006F\"; catalogue https://catalog.nypl.org/record=b11707506. Licence tag on the file page: PD-Scan|PD-US. The NYPL's own page was NOT read (its search returned an empty response to a plain client). The public-domain claim for this scan is the US rule for faithful reproductions of old flat works (a photograph or scan of a public-domain flat work gets no new copyright in the US); other countries may differ. Downloaded through Special:FilePath with width=1600; Wikimedia served its nearest standard size, 1920 px wide. For the film, crop one half of the pair."
+ },
+ {
+  "file": "harvard_obs_1899.jpg",
+  "what": "Photograph of the grounds of Harvard College Observatory from above: the main building with the great dome and the smaller domes and sheds around it",
+  "creator": "Harvard College Observatory (the Commons author field)",
+  "date_made": "1899 (the description says \"circa 1899\")",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Harvard-Observatory-1899.jpg",
+  "licence_field": "Public domain",
+  "credit_line": "Harvard College Observatory, c. 1899",
+  "read_on": "2026-11-13",
+  "notes": "Commons API: LicenseShortName \"Public domain\", UsageTerms \"Public domain\", Artist \"Harvard College Observatory\", DateTimeOriginal \"1899\", Credit \"Harvard College Observatory\". Licence tag on the file page: PD-US. WEAKER PROVENANCE THAN THE STEREO CARD: the page names its source only as \"Harvard College Observatory\", with no link, catalogue number or publication, so neither the date nor a pre-1931 publication can be checked from the page. It meets the keep rule as written (licence field and a named source); use harvard_obs_stereo.jpg where a traceable source is wanted. Served at its original size, 1896x1198."
+ },
+ {
+  "file": "potsdam_obs_1900.jpg",
+  "what": "Picture postcard, \"Astrophysikalisches Observatorium bei Potsdam. Hauptgebäude.\": the main building with its tower and three domes",
+  "creator": "unknown (the Commons author field: \"Unknown author\")",
+  "date_made": "circa 1900 (a postcard, so about a decade later than the 1800s asked for)",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Potsdam,_Brandenburg_-_Astrophysikalisches_Observatorium_(Zeno_Ansichtskarten).jpg",
+  "licence_field": "Public domain",
+  "credit_line": "Postcard, c. 1900 · Zeno.org",
+  "read_on": "2026-11-13",
+  "notes": "Commons API: LicenseShortName \"Public domain\", UsageTerms \"Public domain\", Artist \"Unknown author\", DateTimeOriginal \"circa 1900\", Credit \"Image Zeno.org, ID number 2000065423X\" (http://www.zeno.org/Ansichtskarten.images/I/AK07926a.jpg, from \"10.000 Ansichtskarten von Deutschland um 1900\"; zeno.org itself was not read). Licence tags on the file page: PD-Art-Zeno and PD-old-70-1923. The public-domain claim for this scan is the US rule for faithful reproductions of old flat works (a photograph or scan of a public-domain flat work gets no new copyright in the US); other countries may differ. Downloaded through Special:FilePath with width=1600; Wikimedia served its nearest standard size, 1920 px wide. No engraving or photograph of the observatory from the 1880s or 1890s turned up on Commons."
+ },
+ {
+  "file": "chara_dome.jpg",
+  "what": "Photograph of the CHARA Array on Mount Wilson: one of the 1-metre telescope domes close up, a second dome behind it",
+  "creator": "NOIRLab/NSF/AURA",
+  "date_made": "not stated; released by NOIRLab on 7 January 2026",
+  "source_page": "https://noirlab.edu/public/images/IMG_1345-CC/",
+  "licence_field": "CC BY 4.0",
+  "credit_line": "NOIRLab/NSF/AURA",
+  "read_on": "2026-11-13",
+  "notes": "Copy taken from Commons, https://commons.wikimedia.org/wiki/File:CHARA_(IMG_1345-CC).jpg: LicenseShortName \"CC BY 4.0\", UsageTerms \"Creative Commons Attribution 4.0\", Artist \"NOIRLab/NSF/AURA\". NOIRLab's own image page, read the same day, gives \"Credit: NOIRLab/NSF/AURA\", id IMG_1345-CC, 3414 x 2098 px; and https://noirlab.edu/public/copyright/ says: \"Unless specifically noted, the images, and videos distributed on the public NOIRLab website, along with the texts of press releases, announcements, pictures of the week, blog posts and captions, are licensed under a Creative Commons Attribution 4.0 International License, and hence may on a non-exclusive basis be reproduced without fee provided the credit is clear and visible.\" The credit is an organisation, not a named person. REQUIRED: the credit shown clearly with the picture or in the end credits, changes noted (it is a 1920 px reduction), no implied endorsement, no logo. No people in the picture. Downloaded through Special:FilePath with width=1600; Wikimedia served its nearest standard size, 1920 px wide."
+ },
+ {
+  "file": "chara_aerial_2000.jpg",
+  "what": "Aerial photograph of the CHARA Array site on Mount Wilson: white domes and buildings among the trees",
+  "creator": "Gerard T. van Belle",
+  "date_made": "2000-09-15",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Chara-2000-09-15.JPG",
+  "licence_field": "Public domain",
+  "credit_line": "Gerard T. van Belle, 2000",
+  "read_on": "2026-11-13",
+  "notes": "Commons API: LicenseShortName \"Public domain\", UsageTerms \"Public domain\", Artist \"Gerard T. van Belle\", DateTimeOriginal \"Taken on 15 September 2000\", Credit \"Own work\". Licence tag on the file page: PD-self (the photographer released it). Original size 1280x960, so it is smaller than the 1600 px asked for. No people visible."
+ },
+ {
+  "file": "milkyway_eso0932a.jpg",
+  "what": "\"The Milky Way panorama\", ESO image eso0932a: a 360-degree photographic mosaic of the whole sky, 6000 x 3000 px (the page's \"Large JPEG\", 7.8 MB, https://cdn.eso.org/images/large/eso0932a.jpg)",
+  "creator": "ESO/S. Brunier",
+  "date_made": "released 14 September 2009; photographed August 2008 to February 2009 (ESO press release eso0932)",
+  "source_page": "https://www.eso.org/public/images/eso0932a/",
+  "licence_field": "Unless specifically noted, the images, videos, and music distributed on the public ESO website, along with the texts of press releases, announcements, pictures of the week, blog posts and captions, are licensed under a Creative Commons Attribution 4.0 International License, and may on a non-exclusive basis be reproduced without fee provided the credit is clear and visible.",
+  "credit_line": "ESO/S. Brunier",
+  "read_on": "2026-11-13",
+  "notes": "licence_field is the summary sentence of https://www.eso.org/public/copyright/, read the same day. The same page: \"the full image or footage credit must be presented in a clear and readable manner to all users, with the wording unaltered\"; a credit only in a YouTube description is not enough (\"please include the credit line 'burned in' or overlaid on the video, or clearly visible as a credit at the end\"); \"The license allows to modify ESO material, provided that you indicate what those modifications are\"; no implied endorsement; no ESO logo. The image page: \"Credit: ESO/S. Brunier\" and \"For copyright reasons, we cannot provide here the full 800-million-pixel original image\". Largest file offered is a 27.7 MB TIFF (\"Fullsize Original\"); this is the largest JPEG. WHAT THE PAGE SAYS ABOUT PROJECTION: only \"This magnificent 360-degree panoramic image, covering the entire southern and northern celestial sphere\" and \"The projection used in GigaGalaxy Zoom place the viewer in front of our Galaxy with the Galactic Plane running horizontally through the image — almost as if we were looking at the Milky Way from the outside.\" It names no projection, no coordinate system, no centre and no scale. WHAT I MEASURED on this file against the repo's SAO star set (tools/scene3d/assets/sky/stars.bin, 1,521 stars to V 5): it behaves as an equirectangular (plate carree) map, 16.667 px per degree, longitude growing to the LEFT (the sky as seen from inside, not mirrored), in a frame turned about 3.7 degrees from IAU galactic coordinates. Plain galactic coordinates with l=0 at the centre column miss by about 54 px in x everywhere and by -33 to +33 px in y depending on longitude. With image_vector = R * galactic_unit_vector, R = [[+0.998020, +0.055721, -0.029165], [-0.055203, +0.998308, +0.018264], [+0.030134, -0.016618, +0.999408]] (rotation vector -1.00, -1.70, -3.18 degrees about galactic x, y, z), then lon = atan2(v_y, v_x), lat = asin(v_z), x = 3000 - lon*6000/360, y = 1500 - lat*3000/180, 148 named stars to V 3 fall a median 2.0 px from the brightest pixel nearby (90th percentile 3.6 px). The IAU galactic centre lands at pixel (3053, 1471), not (3000, 1500). Algol is at about (570, 1781), Mirfak at (610, 1630). The fit is mine, a rigid rotation only; local stitching error of a few pixels remains."
+ },
+ {
+  "file": "goodricke_1783_p474.jpg",
+  "what": "Printed page: page 474 of Philosophical Transactions of the Royal Society of London vol. 73 (1783), the first page of John Goodricke's letter, \"XXVI. A Series of Observations on, and a Discovery of, the Period of the Variation of the Light of the bright Star in the Head of Medusa, called Algol\" (\"Read May 15, 1783\")",
+  "creator": "John Goodricke (author); Royal Society of London",
+  "date_made": "1783 (the archive item's own metadata gives date \"1809\" and publisher \"London : Printed by and for C. and R. Baldwin\"; whether this copy is a later printing was not established)",
+  "source_page": "https://archive.org/details/philosophicaltra7317roya/page/n589/mode/1up",
+  "licence_field": "Public domain. The BHL considers that this work is no longer under copyright protection",
+  "credit_line": "Philosophical Transactions of the Royal Society, vol. 73, 1783 · Biodiversity Heritage Library, contributed by the Natural History Museum Library, London",
+  "read_on": "2026-11-13",
+  "notes": "Page image from the Internet Archive item philosophicaltra7317roya (the Biodiversity Heritage Library's scan of the Natural History Museum Library, London, copy), book-reader leaf n589 (checked at https://archive.org/download/philosophicaltra7317roya/page/n589.jpg), fetched 1600 px high from https://iiif.archive.org/image/iiif/3/philosophicaltra7317roya%2fphilosophicaltra7317roya_jp2.zip%2fphilosophicaltra7317roya_jp2%2fphilosophicaltra7317roya_0590.jp2/full/,1600/0/default.jpg (the jp2 file number is the leaf number plus one). licence_field is the item's metadata field \"possible-copyright-status\". BHL's reuse page (about.biodiversitylibrary.org/copyright-and-reuse), read the same day: \"If the files are from a work in the public domain you are free to reuse it including commercial reuse.\"; \"The Biodiversity Heritage Library does not hold any copyrights on any files. If the original works from which the digital versions were produced are in the public domain, so too are the digital files.\"; attribution is appreciated, not required, in the form \"Image from the Biodiversity Heritage Library. Contributed by [Holding Institution]. | www.biodiversitylibrary.org\". The Internet Archive's own terms page could not be read (it serves a script-only page to a plain client). The scan shows print-through from the back of the leaf. The public-domain claim for this scan is the US rule for faithful reproductions of old flat works (a photograph or scan of a public-domain flat work gets no new copyright in the US); other countries may differ."
+ },
+ {
+  "file": "pickering_1880_table8_p22.jpg",
+  "what": "Printed page: page 22 of Proceedings of the American Academy of Arts and Sciences vol. 16 (1880-81), from Edward C. Pickering, \"Dimensions of the Fixed Stars, with especial reference to Binaries and Variables of the Algol Type\", carrying \"TABLE VIII. — Light Curve of β Persei.\"",
+  "creator": "Edward C. Pickering (author); American Academy of Arts and Sciences",
+  "date_made": "1880 (the volume covers May 1880 to June 1881)",
+  "source_page": "https://archive.org/details/proceedingsofame1880amer/page/n35/mode/1up",
+  "licence_field": "NOT_IN_COPYRIGHT",
+  "credit_line": "E. C. Pickering, Proceedings of the American Academy of Arts and Sciences 16, 1880 · Biodiversity Heritage Library, contributed by the MBLWHOI Library",
+  "read_on": "2026-11-13",
+  "notes": "Page image from the Internet Archive item proceedingsofame1880amer (MBLWHOI Library copy, in the Biodiversity Heritage Library collection), book-reader leaf n35 (checked at https://archive.org/download/proceedingsofame1880amer/page/n35.jpg), fetched 1600 px high from https://iiif.archive.org/image/iiif/3/proceedingsofame1880amer%2fproceedingsofame1880amer_jp2.zip%2fproceedingsofame1880amer_jp2%2fproceedingsofame1880amer_0036.jp2/full/,1600/0/default.jpg. licence_field is the item's metadata field \"possible-copyright-status\"; BHL's reuse page reads that value as public domain (\"Can I reuse it? Yes\") and says public-domain files may be reused commercially (quoted under goodricke_1783_p474.jpg). Published in the US in 1880: public domain by age. Table VII (the comparison stars) is on the facing page 21, leaf n34."
+ },
+ {
+  "file": "stebbins_1910_fig3_p199.jpg",
+  "what": "Printed page: page 199 of The Astrophysical Journal vol. 32 (1910), from Joel Stebbins, \"The Measurement of the Light of Stars with a Selenium Photometer, with an Application to the Variations of Algol\", carrying \"FIG. 3.—The Light-Curve of Algol\" (the text on the page before it says of the secondary minimum: \"This has been sought for in vain by visual observers\")",
+  "creator": "Joel Stebbins (author); University of Chicago Press",
+  "date_made": "1910",
+  "source_page": "https://archive.org/details/astrophysicaljou3219unse/page/n240/mode/1up",
+  "licence_field": "(none stated: the archive.org item's metadata has no licence, rights or copyright-status field)",
+  "credit_line": "J. Stebbins, The Astrophysical Journal 32, 185 (1910)",
+  "read_on": "2026-11-13",
+  "notes": "Page image from the Internet Archive item astrophysicaljou3219unse (University of Illinois Urbana-Champaign copy), book-reader leaf n240 (checked at https://archive.org/download/astrophysicaljou3219unse/page/n240.jpg), fetched 1600 px high from https://iiif.archive.org/image/iiif/3/astrophysicaljou3219unse%2fastrophysicaljou3219unse_jp2.zip%2fastrophysicaljou3219unse_jp2%2fastrophysicaljou3219unse_0241.jp2/full/,1600/0/default.jpg. The source states no terms for this scan, and the Internet Archive's general terms page could not be read (script-only page). The basis for use is age alone: published in the US in 1910, public domain in the US. The University of Toronto scan of the same volume (astrophysicaljou32ameruoft, leaf n238) was rejected because the figure's axis label is lost in the gutter. NASA ADS scans were not tried."
+ },
+ {
+  "file": "goodricke_scouler.jpg",
+  "what": "Portrait of John Goodricke (1764-1786), pastel, said by a descendant to have been painted in 1785 by James Scouler; the original is in the possession of the Royal Astronomical Society, London",
+  "creator": "James Scouler",
+  "date_made": "1785 or 1786",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Goodricke_John.jpg",
+  "licence_field": "Public domain",
+  "credit_line": "James Scouler, about 1785 · Royal Astronomical Society",
+  "read_on": "2026-11-13",
+  "notes": "420 x 502. The Commons page's credit reads: 'Original pastel in the possession of the Royal Astronomical Society London; see the Science Photo Library.' The first sourcing pass REJECTED it for that stock-library pointer. Admitted on cpuchip's word, 2026-11-13: 'The goodricke's portrait and chara usage is fine by me.' Basis as put to him: an artwork of the 1780s is public domain by age, and a faithful photograph of an old flat work gets no new copyright under the US rule."
+ },
+ {
+  "file": "algol_chara_movie_sheet.jpg",
+  "what": "The 55 frames of 'Algol AB movie imaged with the CHARA interferometer' tiled 8 across (340 x 340 each): real images of Algol A and B in the near-infrared H band, sorted by orbital phase. From the file's own description: 'This animation was assembled from 55 images of the CHARA interferometer in the near-infrared H-band, sorted according to orbital phase. Because some phases are poorly covered, B jumps at some points along its path.'",
+  "creator": "Dr Fabien Baron, Dept. of Astronomy, University of Michigan",
+  "date_made": "2012-05-11 (observations 2006 to 2010)",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Algol_AB_movie_imaged_with_the_CHARA_interferometer.gif",
+  "licence_field": "CC BY-SA 3.0",
+  "credit_line": "Dr Fabien Baron, Dept. of Astronomy, University of Michigan · CC BY-SA 3.0",
+  "read_on": "2026-11-13",
+  "notes": "SHARE-ALIKE: the licence would ask that an adaptation carry the same licence. Used small and briefly as the thing the film is teaching about, with the author's credit and the licence named on screen and in the end credits, on cpuchip's word, 2026-11-13 ('chara usage is fine by me'), put to him as fair use. Tiled from the GIF with ffmpeg; frames unaltered."
+ },
+ {
+  "file": "algol_chara_triple.jpg",
+  "what": "'The Algol system as it appeared on 12 August 2009 ... a true two-dimensional image with 1/2 milli-arcsecond resolution in the near-infrared H-band ... The elongated appearance of Algol B and the round appearance of Algol A are real. The form of Algol C, however, is an artifact.' (the file's description)",
+  "creator": "Dr Fabien Baron, Dept. of Astronomy, University of Michigan",
+  "date_made": "2012-05-11",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Algol_triple_star_system_imaged_with_the_CHARA_interferometer.jpg",
+  "licence_field": "CC BY-SA 3.0",
+  "credit_line": "Dr Fabien Baron, Dept. of Astronomy, University of Michigan · CC BY-SA 3.0",
+  "read_on": "2026-11-13",
+  "notes": "350 x 159. Same basis as the movie sheet. Not yet used in a scene."
+ }
+]

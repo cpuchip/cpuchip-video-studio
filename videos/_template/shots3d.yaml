@@ -1,0 +1,5 @@
+# One shot per section of the script. `from` is a time in seconds or a reference to the words (docs/ENGINE.md):
+#   "section:<title>", "line:<words>", "lineend:<words>", "word:<line words>|<word>", "end:-<seconds>"; "@<s>" shifts it.
+# Every other key is a parameter the scene reads from ctx.shot.
+shots:
+  - {from: 0, scene: demo_orbit, title: "My video"}

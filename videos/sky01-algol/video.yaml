@@ -1,0 +1,6 @@
+# Film 1 of the sky films: "Why Does That Star Wink?"
+title: Why Does That Star Wink?
+link: https://youtu.be/2HrWNP4aksM
+# No audio in this repo: the narration is a real reading by the film's maker, kept out on purpose. A render from here
+# is the picture alone; timeline.json and beats.json were measured from that reading, so every cue still lands.
+audio: null
