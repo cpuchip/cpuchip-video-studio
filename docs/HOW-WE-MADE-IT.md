@@ -32,7 +32,7 @@ can see how the work divides and try the same with your own agents.
 - **Facts go through a second reader.** The seat that writes a script doesn't check its own facts. astrometrics
   checked film 1's script against its sources, and its changes went in before the narration was recorded.
 - **Write notes against times.** cpuchip's notes on each draft named a time and what was wrong there, like this one
-  on a music video made from the same scenes: "2:43 could bring back the mini graph to show the wink". Each fix was
+  on a music video made from the same scenes: "2:43 could bring back the mini graph to show the wink that way...". Each fix was
   then small, and easy to check.
 
 ## Why this repo exists
