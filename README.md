@@ -22,7 +22,8 @@ stays out of the repo; a render from here is the picture alone, and every cue st
   telemetry mode records what every frame draws (no WebGL, about 2 ms a frame) for checks a person would miss.
 - **Tools** (`tools/`): the renderer (`scene3d.py`: stills, contact sheets, video, telemetry), a beat finder
   (`beats.py`), the telemetry checks (`telecheck.py`), a demo maker, and a scanner for things that must not be
-  published (`leakscan.py`).
+  published (`leakscan.py`), and in `tools/youtube/` an uploader that can't make a video public and a captions tool
+  (you make your own Google app for them; [docs/YOUTUBE.md](docs/YOUTUBE.md) walks you through it).
 - **Film 1** (`videos/sky01-algol/`) and **a 24-second demo** made in code (`videos/demo/`).
 - **Docs for people and agents**: the [pipeline](docs/PIPELINE.md), [how a fact gets on screen](docs/FACTS.md),
   [the engine](docs/ENGINE.md), [uploading to YouTube](docs/YOUTUBE.md), [how we made it](docs/HOW-WE-MADE-IT.md), and
@@ -69,7 +70,7 @@ your stills from three angles, render, then watch the whole thing before anyone 
 CLAUDE.md          rules for coding agents (AGENTS.md links to it)
 docs/              PIPELINE, FACTS, ENGINE, YOUTUBE, HOW-WE-MADE-IT, img/
 engine/            the renderer: engine.js, hud.js, render.mjs, tele.*, scenes/, assets/
-tools/             scene3d.py, beats.py, telecheck.py, demo.py, leakscan.py, setup.sh, test.sh, Dockerfile
+tools/             scene3d.py, beats.py, telecheck.py, demo.py, leakscan.py, setup.sh, test.sh, Dockerfile, youtube/
 tests/             one test file a tool; tests/README.md records each test failing on a broken copy
 videos/            _template/, demo/, sky01-algol/
 ```

@@ -15,8 +15,9 @@ Read before you change anything:
   `render.mjs` (frames to stdout), `tele.*` (telemetry), `scenes/` (one module a scene, registered in
   `scenes/index.js`), `assets/` (pictures and data, each with its credit). Changes to `engine.js` or `hud.js` touch
   every video: keep them backwards compatible, and check film 1 still renders the same.
-- `tools/`: `scene3d.py` (stills, video, telemetry), `beats.py`, `telecheck.py`, `demo.py`, `leakscan.py`. Each
-  says its usage in its first lines.
+- `tools/`: `scene3d.py` (stills, video, telemetry), `beats.py`, `telecheck.py`, `demo.py`, `leakscan.py`, and
+  `youtube/` (`auth.py`, `upload.py`, `captions.py`). Each says its usage in its first lines. Never add "public" to
+  the uploader's allowed list, and never run `auth.py` for the user: signing in is theirs, at a browser.
 - `videos/<slug>/`: `video.yaml`, `shots3d.yaml`, `timeline.json`, `beats.json`, and `build/` (made by the tools,
   not committed).
 
