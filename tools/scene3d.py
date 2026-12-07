@@ -76,9 +76,12 @@ def data(v):
 
 
 def container(v, name, script, args):
-    return ["timeout", "7200", "docker", "run", "--rm", "-i", "--name", f"{OWNER}-{name}-{os.getpid()}", "--memory", MEM,
+    # Windows has no getuid, and its timeout.exe is a pause, not GNU timeout
+    user = f"{os.getuid()}:{os.getgid()}" if hasattr(os, "getuid") else "1000:1000"
+    limit = ["timeout", "7200"] if os.name != "nt" else []
+    return [*limit, "docker", "run", "--rm", "-i", "--name", f"{OWNER}-{name}-{os.getpid()}", "--memory", MEM,
             "--cpus", str(CPUS or max(2, (os.cpu_count() or 8) // max(1, WORKERS))), "-e", f"SCENE3D_SCALE={SCALE}",
-            "--network", "none", "--user", f"{os.getuid()}:{os.getgid()}", "-e", "HOME=/tmp", "-v", f"{REPO}:/repo:ro",
+            "--network", "none", "--user", user, "-e", "HOME=/tmp", "-v", f"{REPO}:/repo:ro",
             "-w", "/repo/engine", IMAGE, "node", script, *args]
 
 

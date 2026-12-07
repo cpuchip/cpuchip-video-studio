@@ -70,4 +70,4 @@ class Video:
 
     def rel(self, path):
         """Path as a container sees it (the repo is mounted at /repo)."""
-        return "/repo/" + os.path.relpath(path, REPO)
+        return "/repo/" + os.path.relpath(path, REPO).replace(os.sep, "/")
